@@ -19,6 +19,7 @@ import { IoCloseOutline } from "react-icons/io5";
 import MachineMarquee from "../MachineMarquee";
 import PopupForm from "../PopupForm";
 import { products } from "@/data/data";
+import Translator from "../Translator";
 
 /* =========================================================
    NAVIGATION ITEMS
@@ -288,12 +289,19 @@ export default function Navbar() {
               </nav>
 
               {/* RIGHT SIDE CTA */}
-              <div className="hidden items-center gap-3 lg:flex">
+                
+              
+              
+              
+              <div className=" items-center gap-3 lg:flex">
+                <div className="ml-auto mr-3 flex shrink-0 items-center lg:ml-0 lg:mr-0">
+                <Translator />
+              </div>
 
                 {/* TALK TO EXPERT */}
                 <Link
                   href="tel:+919999946284"
-                  className="group flex items-center justify-center gap-3 rounded-xl border border-[#D9E5EF] bg-[#F7FAFC] px-3 py-2 text-sm font-semibold text-[#092F4F] transition-all duration-300 hover:border-[#0d2461] hover:text-[#0070FF]"
+                  className="hidden group md:flex items-center justify-center gap-3 rounded-xl border border-[#D9E5EF] bg-[#F7FAFC] px-3 py-2 text-sm font-semibold text-[#092F4F] transition-all duration-300 hover:border-[#0d2461] hover:text-[#0070FF]"
                 >
 
                   <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#EAF5FC] text-[#0d2461] transition-all duration-300 group-hover:bg-[#0d2461] group-hover:text-white">
@@ -322,7 +330,7 @@ export default function Navbar() {
                 {/* GET A QUOTE */}
                 <button
                   onClick={openQuotePopup}
-                  className="group relative flex h-11 items-center gap-2 overflow-hidden rounded-xl bg-[#0d2461] px-5 text-[13px] font-semibold text-white shadow-[0_6px_18px_rgba(7,91,150,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#bb8e2e] hover:shadow-[0_9px_24px_rgba(7,91,150,0.28)]"
+                  className="group hidden  relative md:flex h-11 items-center gap-2 overflow-hidden rounded-xl bg-[#0d2461] px-5 text-[13px] font-semibold text-white shadow-[0_6px_18px_rgba(7,91,150,0.22)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#bb8e2e] hover:shadow-[0_9px_24px_rgba(7,91,150,0.28)]"
                 >
 
                   <FiFileText
@@ -345,6 +353,8 @@ export default function Navbar() {
                 </button>
 
               </div>
+
+            
 
               {/* MOBILE MENU BUTTON */}
               <button
