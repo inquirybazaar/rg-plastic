@@ -108,9 +108,9 @@ export default function Footer() {
           <FooterColumn title="Contact Us">
             <div className="flex flex-col gap-3">
               <ContactLink
-                href="tel:+919891468647"
+                href="tel:+919999946284"
                 icon={<FiPhone />}
-                label="+91 98914 68647"
+                label="+91 99999 46284"
               />
               <ContactLink
                 href="https://maps.app.goo.gl/q27RdELNotqVzsgb9"

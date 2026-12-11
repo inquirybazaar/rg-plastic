@@ -292,7 +292,7 @@ export default function Navbar() {
 
                 {/* TALK TO EXPERT */}
                 <Link
-                  href="tel:+919891468647"
+                  href="tel:+919999946284"
                   className="group flex items-center justify-center gap-3 rounded-xl border border-[#D9E5EF] bg-[#F7FAFC] px-3 py-2 text-sm font-semibold text-[#092F4F] transition-all duration-300 hover:border-[#0d2461] hover:text-[#0070FF]"
                 >
 
@@ -312,7 +312,7 @@ export default function Navbar() {
                     </span>
 
                     <span className="mt-1 font-bold text-[#092F4F] group-hover:text-[#0d2461]">
-                      +91 98914 68647
+                      +91 99999 46284
                     </span>
 
                   </span>
@@ -582,10 +582,10 @@ export default function Navbar() {
                     <span>Call us</span>
 
                     <a
-                      href="tel:+919891468647"
+                      href="tel:+919999946284"
                       className="font-semibold text-[#075B96]"
                     >
-                      +91 98914 68647
+                      +91 99999 46284
                     </a>
 
                   </div>

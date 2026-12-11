@@ -4510,6 +4510,455 @@ export const products = [
   },
 
   {
+    name: "Monolayer HDPE / LDPE / LLDPE Film Machine",
+    slug: "monolayer-film-machine",
+    model: "DEW 35/400 / DEW 40/600 / DEW 45/800 / DEW 55/1000",
+
+    category: {
+      name: "Plastic Recycling Machinery",
+      slug: "plastic-recycling-machinery",
+    },
+
+    description:
+      "A high-performance monolayer film extrusion machine designed for manufacturing HDPE, LDPE and LLDPE plastic films. Dharam Engg Work offers reliable machinery engineered for consistent film production, efficient processing and versatile packaging applications.",
+
+    images: [
+      {
+        src: "/products/mono.webp",
+        alt: "Monolayer HDPE, LDPE and LLDPE Film Machine by Dharam Engg Work",
+        label: "Monolayer Film Machine",
+      },
+    ],
+
+    highlights: [
+      {
+        value: "35–55 mm",
+        label: "Screw Size",
+      },
+      {
+        value: "28–80 kg/hr",
+        label: "Max. Extrusion Output",
+      },
+      {
+        value: "15–150 micron",
+        label: "Film Thickness",
+      },
+      {
+        value: "4 Models",
+        label: "Available Configurations",
+      },
+    ],
+
+    specifications: [
+      {
+        label: "Product Name",
+        value: "Monolayer HDPE / LDPE / LLDPE Film Machine",
+      },
+      {
+        label: "Machine Type",
+        value: "Monolayer Plastic Film Extrusion Machine",
+      },
+      {
+        label: "Manufacturer",
+        value: "Dharam Engg Work",
+      },
+      {
+        label: "Compatible Materials",
+        value: "HDPE, LDPE and LLDPE",
+      },
+      {
+        label: "Available Models",
+        value: "DEW 35/400, DEW 40/600, DEW 45/800, DEW 55/1000",
+      },
+      {
+        label: "Screw Size",
+        value: "35 mm, 40 mm, 45 mm, 55 mm",
+      },
+      {
+        label: "Layflat Width",
+        value: "100–1000 mm",
+      },
+      {
+        label: "Film Thickness",
+        value: "15–150 micron",
+      },
+      {
+        label: "Maximum Extrusion Output",
+        value: "28–80 kg/hr",
+      },
+      {
+        label: "Main Motor",
+        value: "5.5–22 kW",
+      },
+    ],
+
+    modelSpecifications: [
+      {
+        model: "DEW 35/400",
+        screwSizeMM: 35,
+        layflatWidthMM: "100–400",
+        filmThicknessMicron: "15–100",
+        maxExtrusionOutputKgHr: 28,
+        mainMotorKW: 5.5,
+      },
+      {
+        model: "DEW 40/600",
+        screwSizeMM: 40,
+        layflatWidthMM: "200–600",
+        filmThicknessMicron: "20–150",
+        maxExtrusionOutputKgHr: 35,
+        mainMotorKW: 7.5,
+      },
+      {
+        model: "DEW 45/800",
+        screwSizeMM: 45,
+        layflatWidthMM: "300–800",
+        filmThicknessMicron: "20–150",
+        maxExtrusionOutputKgHr: 55,
+        mainMotorKW: 11,
+      },
+      {
+        model: "DEW 55/1000",
+        screwSizeMM: 55,
+        layflatWidthMM: "400–1000",
+        filmThicknessMicron: "20–150",
+        maxExtrusionOutputKgHr: 80,
+        mainMotorKW: 22,
+      },
+    ],
+
+    overview:
+      "Our Monolayer HDPE / LDPE / LLDPE Film Machines are designed for manufacturing different types of plastic films used in packaging and industrial applications. These machines support multiple production requirements with different models offering varied screw sizes, film widths, thickness ranges and extrusion capacities. Suitable for producing carry bags, garbage bags, T-shirt bags, liners, shopping bags, plain sheets and agricultural films, these machines provide flexible production options for plastic film manufacturers.",
+
+    features: [
+      {
+        title: "Versatile Film Manufacturing",
+        description:
+          "Designed to process HDPE, LDPE and LLDPE materials for manufacturing different types of plastic films.",
+      },
+      {
+        title: "Multiple Model Options",
+        description:
+          "Available in different models to accommodate varying production capacities and film manufacturing requirements.",
+      },
+      {
+        title: "Flexible Film Width",
+        description:
+          "Supports different layflat widths, allowing manufacturers to produce films according to their application requirements.",
+      },
+      {
+        title: "Adjustable Film Thickness Range",
+        description:
+          "Supports film thickness ranges from 15 to 150 microns, depending on the selected model.",
+      },
+      {
+        title: "Efficient Extrusion Output",
+        description:
+          "Available with extrusion capacities ranging from 28 kg/hr to 80 kg/hr across different models.",
+      },
+      {
+        title: "Industrial Production Capability",
+        description:
+          "Designed for plastic film manufacturing operations requiring consistent production and reliable machine performance.",
+      },
+    ],
+
+    applications: [
+      {
+        title: "Carry Bag Manufacturing",
+        subtitle:
+          "Suitable for producing plastic carry bags used in retail stores, shops and commercial establishments.",
+        image: "/images/applications/plastic-carry-bag-manufacturing.webp",
+      },
+      {
+        title: "Garbage Bag Production",
+        subtitle:
+          "Used for manufacturing plastic garbage bags for waste collection and disposal applications.",
+        image: "/images/applications/plastic-garbage-bag-production.webp",
+      },
+      {
+        title: "T-Shirt Bag Manufacturing",
+        subtitle:
+          "Suitable for producing T-shirt-style plastic bags commonly used in shopping and retail packaging.",
+        image: "/images/applications/t-shirt-bag-manufacturing.webp",
+      },
+      {
+        title: "Shopping Bag Production",
+        subtitle:
+          "Supports the manufacturing of plastic shopping bags for different commercial and packaging requirements.",
+        image: "/images/applications/plastic-shopping-bag-production.webp",
+      },
+      {
+        title: "Agricultural Film Production",
+        subtitle:
+          "Used for producing agricultural plastic films for suitable farming and agricultural applications.",
+        image: "/images/applications/agricultural-film-production.webp",
+      },
+    ],
+
+    whyChooseUs: [
+      {
+        title: "Multiple Production Configurations",
+        description:
+          "Four model options to accommodate different screw sizes, film widths, thickness ranges and output requirements.",
+      },
+      {
+        title: "Versatile Material Processing",
+        description:
+          "Designed for compatible HDPE, LDPE and LLDPE film manufacturing applications.",
+      },
+      {
+        title: "Flexible Film Production",
+        description:
+          "Model options support a wide range of layflat widths and film thickness requirements.",
+      },
+      {
+        title: "Technical Support",
+        description:
+          "Assistance in selecting a suitable monolayer film machine configuration for your production requirements.",
+      },
+    ],
+
+    certifications: [],
+
+    brochure: null,
+
+    seo: {
+      title: "Monolayer Film Machine Manufacturer in India",
+      description:
+        "Explore Monolayer HDPE, LDPE and LLDPE Film Machine by Dharam Engg Work. Multiple models for plastic bag and film production.",
+      primaryKeyword: "Monolayer Film Machine",
+      secondaryKeywords:
+        "HDPE Film Machine, LDPE Film Machine, LLDPE Film Machine",
+    },
+
+    isActive: true,
+  },
+
+  {
+    name: "ABA Film Machine",
+    slug: "aba-film-machine",
+    model: "DEW 35-40/ABA / DEW 35-45/ABA / DEW 40-45/ABA",
+
+    category: {
+      name: "Plastic Recycling Machinery",
+      slug: "plastic-recycling-machinery",
+    },
+
+    description:
+      "A high-performance ABA film extrusion machine designed for manufacturing multilayer plastic films using HDPE, LDPE and LLDPE materials. Dharam Engg Work offers advanced three-layer extrusion configurations designed to support flexible film production for packaging and agricultural applications.",
+
+    images: [
+      {
+        src: "/products/ABA.webp",
+        alt: "ABA Film Machine by Dharam Engg Work",
+        label: "ABA Film Machine",
+      },
+    ],
+
+    highlights: [
+      {
+        value: "35–45 mm",
+        label: "Screw Size",
+      },
+      {
+        value: "65–85 kg/hr",
+        label: "Max. Extrusion Output",
+      },
+      {
+        value: "10–200 micron",
+        label: "Film Thickness",
+      },
+      {
+        value: "3 Models",
+        label: "Available Configurations",
+      },
+    ],
+
+    specifications: [
+      {
+        label: "Product Name",
+        value: "ABA Film Machine",
+      },
+      {
+        label: "Machine Type",
+        value: "Three-Layer ABA Plastic Film Extrusion Machine",
+      },
+      {
+        label: "Manufacturer",
+        value: "Dharam Engg Work",
+      },
+      {
+        label: "Compatible Materials",
+        value: "HDPE, LDPE and LLDPE",
+      },
+      {
+        label: "Available Models",
+        value: "DEW 35-40/ABA, DEW 35-45/ABA, DEW 40-45/ABA",
+      },
+      {
+        label: "Extruder Configuration",
+        value: "Two extruders with A-B-A layer arrangement",
+      },
+      {
+        label: "Layflat Width",
+        value: "200–1000 mm",
+      },
+      {
+        label: "Film Thickness",
+        value: "10–200 micron",
+      },
+      {
+        label: "Maximum Extrusion Output",
+        value: "65–85 kg/hr",
+      },
+    ],
+
+    modelSpecifications: [
+      {
+        model: "DEW 35-40/ABA",
+        screwSizeMM:
+          "Extruder A: 35 (Inner & Outer Layer); Extruder B: 40 (Middle Layer)",
+        layflatWidthMM: "200–600",
+        filmThicknessMicron: "10–100",
+        maxExtrusionOutputKgHr: 65,
+        mainMotor:
+          "Extruder A: 5.5 kW (7.5 HP); Extruder B: 11 kW (15 HP)",
+        machineDimensionMXWXH: "3.5 × 3 × 4.5",
+      },
+      {
+        model: "DEW 35-45/ABA",
+        screwSizeMM:
+          "Extruder A: 35 (Inner & Outer Layer); Extruder B: 45 (Middle Layer)",
+        layflatWidthMM: "300–800",
+        filmThicknessMicron: "20–150",
+        maxExtrusionOutputKgHr: 75,
+        mainMotor:
+          "Extruder A: 5.5 kW (7.5 HP); Extruder B: 11 kW (15 HP)",
+        machineDimensionMXWXH: "4 × 3.5 × 4.8",
+      },
+      {
+        model: "DEW 40-45/ABA",
+        screwSizeMM:
+          "Extruder A: 40 (Inner & Outer Layer); Extruder B: 45 (Middle Layer)",
+        layflatWidthMM: "400–1000",
+        filmThicknessMicron: "20–200",
+        maxExtrusionOutputKgHr: 85,
+        mainMotor:
+          "Extruder A: 11 kW (15 HP); Extruder B: 22.5 kW (30 HP)",
+        machineDimensionMXWXH: "4.5 × 4 × 5",
+      },
+    ],
+
+    overview:
+      "Our ABA Film Machines are designed for manufacturing multilayer plastic films using a three-layer extrusion configuration. The machine uses two extruders to produce films with an A-B-A layer arrangement, where the outer layers are processed through Extruder A and the middle layer through Extruder B. Available in multiple models, these machines support different film widths, thickness ranges and production capacities to meet diverse manufacturing requirements. Suitable for carry bags, garbage bags, T-shirt bags, liners, shopping bags, plain sheets and agricultural films, ABA Film Machines provide flexible solutions for plastic film manufacturing.",
+
+    features: [
+      {
+        title: "Three-Layer ABA Film Extrusion",
+        description:
+          "Designed with an A-B-A extrusion configuration to manufacture multilayer plastic films with two outer layers and one middle layer.",
+      },
+      {
+        title: "Dual Extruder Configuration",
+        description:
+          "Equipped with two extruders, supporting separate material processing for the outer and middle film layers.",
+      },
+      {
+        title: "Multiple Production Models",
+        description:
+          "Available in three different configurations to accommodate varying film manufacturing requirements.",
+      },
+      {
+        title: "Flexible Film Width Options",
+        description:
+          "Supports layflat widths ranging from 200 mm to 1000 mm, depending on the selected model.",
+      },
+      {
+        title: "Wide Film Thickness Range",
+        description:
+          "Offers film thickness capabilities from 10 microns up to 200 microns across different models.",
+      },
+      {
+        title: "High Extrusion Output",
+        description:
+          "Available with maximum extrusion output capacities of 65 kg/hr, 75 kg/hr and 85 kg/hr.",
+      },
+    ],
+
+    applications: [
+      {
+        title: "Carry Bag Manufacturing",
+        subtitle:
+          "Suitable for producing multilayer plastic carry bags for retail stores, shopping outlets and commercial packaging.",
+        image: "/images/applications/plastic-carry-bag-manufacturing.webp",
+      },
+      {
+        title: "Garbage Bag Production",
+        subtitle:
+          "Used for manufacturing multilayer garbage bags for waste collection and disposal requirements.",
+        image: "/images/applications/plastic-garbage-bag-production.webp",
+      },
+      {
+        title: "T-Shirt Bag Manufacturing",
+        subtitle:
+          "Supports the production of T-shirt-style plastic bags for shopping and retail applications.",
+        image: "/images/applications/t-shirt-bag-manufacturing.webp",
+      },
+      {
+        title: "Shopping Bag Production",
+        subtitle:
+          "Suitable for manufacturing plastic shopping bags with multilayer film structures.",
+        image: "/images/applications/plastic-shopping-bag-production.webp",
+      },
+      {
+        title: "Agricultural Film Production",
+        subtitle:
+          "Used for manufacturing suitable multilayer agricultural films for various farming applications.",
+        image: "/images/applications/agricultural-film-production.webp",
+      },
+    ],
+
+    whyChooseUs: [
+      {
+        title: "Advanced ABA Configuration",
+        description:
+          "A-B-A layer arrangement supports multilayer plastic film manufacturing with separate outer and middle-layer processing.",
+      },
+      {
+        title: "Multiple Machine Models",
+        description:
+          "Three configurations accommodate different screw sizes, film widths, thickness ranges and output requirements.",
+      },
+      {
+        title: "Flexible Film Production",
+        description:
+          "Supports a broad range of layflat widths and film thicknesses for varied packaging and agricultural applications.",
+      },
+      {
+        title: "Technical Support",
+        description:
+          "Assistance in selecting a suitable ABA film machine model for your production requirements.",
+      },
+    ],
+
+    certifications: [],
+
+    brochure: null,
+
+    seo: {
+      title: "ABA Film Machine Manufacturer in India",
+      description:
+        "Dharam Engg Work offers ABA Film Machines for multilayer plastic film manufacturing with multiple models and configurations.",
+      primaryKeyword: "ABA Film Machine",
+      secondaryKeywords:
+        "ABA Machine, Three Layer Film Machine, Multilayer Film Machine",
+    },
+
+    isActive: true,
+  },
+
+  {
     name: "LDPE Film Machine",
     slug: "ldpe-film-machine",
     model: "DEW LD Series",

@@ -144,7 +144,7 @@ export default function ContactPage() {
                   </a>{" "}
                   {/* Phone */}{" "}
                   <a
-                    href="tel:+919891468647"
+                    href="tel:+919999946284"
                     className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 transition hover:bg-white/10"
                   >
                     {" "}
@@ -160,7 +160,7 @@ export default function ContactPage() {
                       </span>{" "}
                       <span className="mt-1 block text-sm font-medium">
                         {" "}
-                        +91 98914 68647{" "}
+                        +91 99999 46284{" "}
                       </span>{" "}
                     </span>{" "}
                   </a>{" "}
@@ -407,7 +407,7 @@ export default function ContactPage() {
               <h3 className="mt-5 font-semibold">Phone & Enquiries</h3>
 
               <p className="mt-2 text-sm leading-6 text-gray-500">
-                <a href="tel:+919891468647">+91 98914 68647</a>
+                <a href="tel:+919999946284">+91 99999 46284</a>
                 <br />
                 <a href="mailto:info@dharamenggwork.com">
                   info@dharamenggwork.com

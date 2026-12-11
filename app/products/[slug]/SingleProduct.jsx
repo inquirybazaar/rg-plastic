@@ -146,7 +146,7 @@ export default function SingleProduct({ product }) {
         </button>
 
         <Link
-          href="https://wa.me/919891468647"
+          href="https://wa.me/919999946284"
           className={`inline-flex items-center justify-center gap-2 rounded-lg bg-green-500 px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-green-600 ${focus}`}
         >
           <FaWhatsapp size={15} />
@@ -198,9 +198,9 @@ export default function SingleProduct({ product }) {
 
       {/* Specs */}
       <section id="specs" className="scroll-mt-14 bg-[#EDF1F4]">
-        <div className="mx-auto grid max-w-[1360px] gap-12 px-5 py-16 sm:px-8 md:px-8 md:py-13 lg:grid-cols-[1.4fr_.6fr] lg:gap-10">
+        <div className="mx-auto grid max-w-[1360px] gap-12 px-5 py-16  md:px-1 md:py-13 lg:grid-cols-[1.4fr_.6fr] md:gap-5">
           {/* Specifications */}
-          <div>
+          <div className="min-w-0">
             <Heading title="Technical specifications" />
 
 
@@ -212,14 +212,14 @@ export default function SingleProduct({ product }) {
 
                   {/* Dynamic Model Specifications Table */}
                   {product.modelSpecifications?.length > 0 ? (
-                    <div className="w-full overflow-x-auto">
+                    <div className="w-full max-w-full overflow-x-auto overscroll-x-contain">
                       <table className="w-full min-w-[650px] text-left text-sm">
                         <thead className="bg-slate-50">
                           <tr>
                             {Object.keys(product.modelSpecifications[0]).map((key) => (
                               <th
                                 key={key}
-                                className="whitespace-nowrap px-5 py-4 font-semibold text-slate-800"
+                                className=" px-3 py-4 font-semibold text-slate-800"
                               >
                                 {product.modelSpecificationHeadings?.[key] ??
                                   key
@@ -240,7 +240,7 @@ export default function SingleProduct({ product }) {
                               {Object.keys(product.modelSpecifications[0]).map((key) => (
                                 <td
                                   key={key}
-                                  className="whitespace-nowrap px-5 py-4 text-slate-600"
+                                  className=" px-3 py-4 text-slate-600"
                                 >
                                   {item[key] ?? "—"}
                                 </td>
@@ -315,7 +315,7 @@ export default function SingleProduct({ product }) {
 
       {/* Features */}
       <section id="features" className="scroll-mt-14 bg-[#0B2233]">
-        <div className="mx-auto max-w-[1360px] px-5 py-16 sm:px-8 md:px-8 md:py-13">
+        <div className="mx-auto max-w-[1360px] px-5 py-16 sm:px-8 md:px-1 md:py-13">
           <Heading light title="Features" />
           <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {product.features.map((item) => (
@@ -335,7 +335,7 @@ export default function SingleProduct({ product }) {
       {/* Applications */}
 
       <section id="applications" className="scroll-mt-14">
-        <div className="mx-auto max-w-[1360px] px-5 py-6 sm:px-8 md:px-8 md:py-13">
+        <div className="mx-auto max-w-[1360px] px-5 py-6  md:px-1 md:py-13">
           <Heading
             title="Where it works"
             intro="From the factory floor to the server room, one generator size covers many jobs."
@@ -364,7 +364,7 @@ export default function SingleProduct({ product }) {
 
       {/* Enquiry */}
       <section id="enquiry" className="scroll-mt-14 bg-[#0d2461]">
-        <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[.8fr_1.2fr] md:gap-16 md:px-8 md:py-13">
+        <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-16 lg:grid-cols-[.8fr_1.2fr] md:gap-10 md:px-1 md:py-13">
           <div className="text-white">
             <h2 className={`text-4xl font-bold leading-none sm:text-5xl`}>
               Tell us your power need.
