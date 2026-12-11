@@ -4524,7 +4524,7 @@ export const products = [
 
     images: [
       {
-        src: "/products/mono.webp",
+        src: "/products/Mono.webp",
         alt: "Monolayer HDPE, LDPE and LLDPE Film Machine by Dharam Engg Work",
         label: "Monolayer Film Machine",
       },
