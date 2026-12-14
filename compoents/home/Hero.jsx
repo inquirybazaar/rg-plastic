@@ -21,6 +21,7 @@ const heroSlides = [
 
 export default function Hero() {
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
+  const HeadingTag = activeSlideIndex === 0 ? "h1" : "h2";
 
   return (
     <section className="relative isolate min-h-[750px] h-screen w-full overflow-hidden bg-[#101d1b]">
@@ -72,13 +73,13 @@ export default function Hero() {
            
 
             {/* HEADING */}
-            <h1 className="max-w-[950px] text-[39px] font-extrabold leading-15 tracking-[-0.045em] text-white sm:text-[55px] ">
+            <HeadingTag className="max-w-[950px] text-[39px] font-extrabold leading-15 tracking-[-0.045em] text-white sm:text-[55px] ">
 
               {heroSlides[activeSlideIndex].machineName}
 
             
 
-            </h1>
+            </HeadingTag>
 
             {/* DESCRIPTION */}
             <p className="mt-2 max-w-[650px] text-[13px] leading-6 text-white/75 sm:text-[15px] sm:leading-6 ">
