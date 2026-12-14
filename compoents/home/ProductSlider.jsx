@@ -94,10 +94,11 @@ export default function ProductSlider() {
               </span>
             </div>
 
-            <h2 className="max-w-[800px] text-[34px] font-extrabold  leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[48px]">
-              High-Performance Plastic Recycling
+            <h2 className="max-w-[900px] text-[34px]  font-extrabold  leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[42px]">
+             High-Performance Plastic Processing
+
               <span className="mt-1 block text-[#093372]">
-                & Processing Machinery
+               & Recycling Machinery Manufacturer
               </span>
             </h2>
           </div>

@@ -70,19 +70,16 @@ export default function Cta() {
                   </div>
 
                   {/* Heading */}
-                  <h2 className="mt-7 max-w-md text-[34px] font-extrabold leading-[1.08] tracking-[-0.035em] sm:text-[42px] ">
-                    Looking for the Right
+                  <h2 className="mt-7 max-w-md text-[34px] font-extrabold leading-[1.08] tracking-[-0.035em] sm:text-[38px] ">
+                    Looking for the Right Plastic Processing 
                     <span className="block text-[#fff]">
-                      Plastic Moulding Machine?
+                     or Recycling Machinery?
                     </span>
                   </h2>
 
                   {/* Description */}
-                  <p className="mt-5 max-w-lg text-[14px]  text-white/75 sm:text-[15px] ">
-                    Tell us about your production requirements, target material,
-                    mould dimensions and application. Our technical engineering
-                    team can help determine the right machine configuration for
-                    your production needs.
+                  <p className="mt-5 max-w-lg text-[14px]  text-white/75 sm:text-[13px] ">
+                    Share your production requirements, details regarding raw materials, pipe specifications, and intended applications with us. At Dharam Engg. Works, our experienced team will help you select the right plastic processing machinery—including equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, as well as recycling machinery. Our priority is to provide reliable technical solutions characterized by high-quality workmanship, durable construction, and efficiency, tailored to the specific needs of your business.
                   </p>
 
                   {/* =================================================

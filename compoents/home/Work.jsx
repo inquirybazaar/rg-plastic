@@ -61,7 +61,7 @@ export default function Work() {
         {/* =================================================
             HEADING
         ================================================== */}
-        <div className="mx-auto max-w-5xl text-center">
+        <div className="mx-auto max-w-6xl text-center">
 
           <div className="mb-4 inline-flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.18em] text-[#00356B]">
             <span className="h-1.5 w-1.5 rounded-full bg-[#00356B]" />
@@ -69,13 +69,13 @@ export default function Work() {
           </div>
 
           <h2 className="text-[34px] font-extrabold  leading-[1.05] tracking-[-0.035em] text-[#061A2A] sm:text-[44px] lg:text-[52px]">
-            Our Plant Processing{" "}
-            <span className="text-[#0d2461]">Machine Manufacturing Process</span>
+           Our Plastic Processing & 
+{" "}
+            <span className="text-[#0d2461]">Recycling Machinery Manufacturing Process</span>
           </h2>
 
-          <p className="mx-auto mt-4 max-w-2xl text-[13px] leading-6 text-slate-600 sm:text-[14px] sm:leading-7">
-            At Dharam Engg Work, we follow a structured approach to delivering reliable industrial machinery. As a Plant Processing Machine Manufacturer, we focus on understanding customer requirements, planning suitable machine solutions, maintaining manufacturing quality, and ensuring dependable performance at every stage of the process.
-          </p>
+          <p className="mx-auto mt-4 max-w-7xl text-[13px] leading-6 text-slate-600 sm:text-[14px] sm:leading-6">
+At Dharam Engg. Works, we prioritize quality throughout the manufacturing process, producing reliable and efficient machinery for plastics processing and recycling. Active since 1979, we combine over 40 years of industry experience with the expertise of skilled technicians and optimized equipment designs. Our product range includes, among others, plastic pelletizing machines, production lines for HDPE, rigid PVC, and LDPE pipes, as well as fully automated washing lines. Every machine is built at our facility in New Delhi under the supervision of qualified specialists. We place a strong emphasis on robust construction, high-quality components, operational efficiency, and the customization of equipment to meet individual client requirements. Through a continuous commitment to improvement and by incorporating feedback from our customers, we consistently enhance the quality of our products and provide reliable after-sales support.          </p>
         </div>
 
         {/* =================================================

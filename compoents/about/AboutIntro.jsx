@@ -41,12 +41,8 @@ export default function AboutIntro() {
 
             {/* Description */}
             <p className="mt-7 max-w-[540px] text-[15px] leading-7 text-gray-600 sm:text-base">
-              At Dharam Engg Work, we are committed to delivering
-              reliable and innovative plastic extrusion machinery designed
-              for performance, precision and long-term productivity. With
-              years of industry experience and technical expertise, we help
-              businesses build efficient solutions that stand the test of
-              time.
+             Dharam Engg Works was established in 1979. Our manufacturing facility is located in the Wazirpur Industrial Area in New Delhi. Our director, Mr. Dharam Jit Singh, has over 40 years of experience in the design and manufacture of machinery for plastics processing.
+
             </p>
 
             {/* Feature Points */}

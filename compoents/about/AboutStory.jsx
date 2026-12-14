@@ -25,9 +25,7 @@ const sections = [
     title: "Our Vision",
     eyebrow: "WHERE WE'RE GOING",
     number: "02",
-    description:
-      "Our vision is to become a trusted name in plastic processing machinery by continuously improving our technology, manufacturing capabilities and customer experience. We aim to help businesses achieve greater productivity through practical and innovative solutions.",
-    points: [
+    description:"Dharam Engg. Works dreams of becoming the trusted name in plastic processing and recycling machinery in India and beyond. Dharam Engg. Works keeps working on ideas, better designs, higher quality parts and machines that run smoother. Dharam Engg. Works builds ties with customers, delivers reliable products and offers solid after‑sales help. With these efforts, Dharam Engg. Works hopes to help the plastic manufacturing and recycling industry grow and thrive everywhere.",    points: [
       "Advancing Plastic Processing Technology",
       "Driving Manufacturing Efficiency",
       "Creating Smarter Solutions",
@@ -214,7 +212,7 @@ export default function AboutStory() {
                 </div>
 
                 {/* Description */}
-                <p className="mt-7 text-[15px] leading-7 text-gray-600 sm:text-base">
+                <p className="mt-7 text-[15px] leading-6 text-gray-600 sm:text-base">
                   {section.description}
                 </p>
 

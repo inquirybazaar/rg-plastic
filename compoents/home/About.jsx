@@ -47,7 +47,7 @@ export default function AboutSection() {
 
             {/* Main image */}
             <div className="relative z-10 overflow-hidden rounded-[18px] sm:rounded-[22px]">
-              <div className="aspect-[4/3] overflow-hidden bg-[#edf3f1]">
+              <div className="aspect-[4/4] overflow-hidden bg-[#edf3f1]">
                 <img
                   src="https://media.istockphoto.com/id/140452780/photo/factory-molding-machine.jpg?s=612x612&w=0&k=20&c=WvYsHIxu3HAAMmehcxEWGSqZCMG46X1lOVUWgFomSI8="
                   alt="Texmo Precision Machinery manufacturing facility"
@@ -90,10 +90,10 @@ export default function AboutSection() {
               </div>
 
               {/* Heading */}
-              <h2 className="relative max-w-full text-[31px] font-extrabold  leading-[1.08] tracking-[-0.025em] text-[#0d2461] sm:text-[39px] lg:text-[42px] xl:text-[48px]">
-                Leading Plant Processing{" "}
+              <h2 className="relative max-w-full text-[31px] font-extrabold  leading-[1.08] tracking-[-0.025em] text-[#0d2461] sm:text-[39px]  ">
+                Leading Plastic Processing {" "}
                 <span className=" text-[#0d2461]">
-                  Machine Manufacturer
+                  & Recycling Machinery Manufacturer
                 </span>
               </h2>
 
@@ -101,10 +101,10 @@ export default function AboutSection() {
               <div className="relative my-6 h-px w-14 bg-[#0d2461]" />
 
               {/* Description */}
-              <div className="relative max-w-[620px] space-y-4 text-[13px] leading-6 text-black sm:text-[14px] sm:leading-7">
+              <div className="relative max-w-[620px] space-y-4 text-[13px] leading-6 text-black sm:text-[14px] sm:leading-6">
 
                 <p>
-                  Dharam Engg Work is dedicated to manufacturing reliable industrial machinery and plant processing solutions designed to meet diverse industrial requirements. With a strong focus on quality engineering, durable construction, and efficient performance, we aim to help businesses improve productivity and streamline their operations.
+Dharam Engg. Works is a trusted manufacturer of plastic processing and recycling machinery, established in 1979 and based in the Wazirpur Industrial Area, New Delhi. With over 40 years of industry experience, we specialize in producing high-quality equipment, including plastic granulation lines; machinery for the production of HDPE, rigid PVC, and LDPE pipes; fully automated washing lines; equipment for agricultural and garden pipes; machinery for manufacturing plastic twine (sutli); tarpaulin production lines; plastic waste crushers; and various other plastic processing machines. By placing a strong emphasis on high-quality engineering, optimal design, durable construction, and reliable performance, we strive to meet the diverse needs of the industry. Our skilled technicians ensure the highest production standards, while our customer-centric approach and after-sales support help businesses enhance their productivity and achieve high operational efficiency.
                 </p>
               </div>
 
