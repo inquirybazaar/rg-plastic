@@ -17,6 +17,7 @@ const industries = [
   {
     number: "01",
     category: "Plastic Recycling",
+    alt: "Plastic Waste Recycling and Material Recovery Solutions",
     title: "Efficient solutions for processing plastic waste into reusable materials.",
     description: "Efficient solutions for processing plastic waste into reusable materials.",
     image:
@@ -26,6 +27,7 @@ const industries = [
   {
     number: "02",
     category: "Granule Manufacturing",
+    alt: "Plastic Granule Manufacturing and Recycling Applications",
     title: "Caps, Closures & Thin-Wall",
     description: "Machinery for consistent plastic granule production",
     image:
@@ -35,6 +37,7 @@ const industries = [
   {
     number: "03",
     category: "Thermocol & EPS Recycling",
+    alt: "Thermocol and EPS Waste Recycling Applications",
     title: "Syringes & Diagnostic Labware",
     description: "ISO Class 7/8 Cleanroom compatible",
     image:
@@ -44,6 +47,7 @@ const industries = [
   {
     number: "04",
     category: "Plastic Film Recycling",
+    alt: "Industrial Plastic Film Recycling Applications",
     title: "Switchgears & Terminal Blocks",
     description: "Agglomerators for processing lightweight plastic waste.",
     image:
@@ -53,6 +57,7 @@ const industries = [
   {
     number: "05",
     category: "Material Mixing",
+    alt: "Plastic Raw Material Mixing and Processing Applications",
     title: "Appliances & Storage Crates",
     description: "Mixture machines for blending plastic materials and additives.",
     image:
@@ -62,6 +67,7 @@ const industries = [
   {
     number: "06",
     category: "Extrusion & Pelletizing",
+    alt: "Plastic Extrusion and Pelletizing Machinery Applications",
     title: "Drip Emitters & Sprinklers",
     description: "Vented extruders and granule machines for plastic processing.",
     image:
@@ -71,6 +77,7 @@ const industries = [
   {
     number: "07",
     category: "Industrial Processing",
+    alt: "Industrial Plastic Processing Machinery Solutions",
     title: "Pipe Couplers & Conduit Bends",
     description: "Reliable machinery for diverse plastic recycling applications.",
     image:
@@ -155,7 +162,7 @@ export default function Industry() {
                 {/* Image */}
                 <img
                   src={industry.image}
-                  alt={industry.title}
+                  alt={industry.alt || industry.title}
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover opacity-[0.72] transition-all duration-700 ease-out group-hover:scale-110 group-hover:opacity-80"
                 />

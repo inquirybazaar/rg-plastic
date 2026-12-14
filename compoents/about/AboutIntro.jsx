@@ -105,7 +105,7 @@ export default function AboutIntro() {
               <div className="relative aspect-[1.35/1] sm:aspect-[1.5/1]">
                 <Image
                   src="https://plus.unsplash.com/premium_photo-1664298925852-a10f7112c548?w=1200&auto=format&fit=crop&q=80"
-                  alt="Dharam Engg Work"
+                  alt="Dharam Engg. Works Plastic Processing Machinery Manufacturer"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 55vw"

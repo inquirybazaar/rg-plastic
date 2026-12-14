@@ -19,6 +19,7 @@ const sections = [
     ],
     image:
       "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1400&q=85",
+      alt:"Our Mission at Dharam Engg. Works Plastic Machinery",
     reverse: false,
   },
   {
@@ -33,6 +34,7 @@ const sections = [
     ],
     image:
       "https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=1400&q=85",
+      alt:"Our Vision for Plastic Processing and Recycling Machinery",
     reverse: true,
   },
   //   {
@@ -133,7 +135,7 @@ export default function AboutStory() {
 
                     <Image
                       src={section.image}
-                      alt={`${section.title} - Dharam Engg Work`}
+                      alt={section.alt}
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover transition-transform duration-700 hover:scale-105"

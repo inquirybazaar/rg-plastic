@@ -20,6 +20,7 @@ const products = [
     description:
       "Designed for efficient plastic recycling and granule production, vented extruder granule machines support material processing with moisture and volatile removal during extrusion.",
     image: "/products/Vented.webp",
+    alt: "Vented Extruder Granule Machine Manufacturer in India",
   },
   {
     slug: "two-stage-granule-machine",
@@ -27,6 +28,7 @@ const products = [
     description:
       "Two-stage granule machines are designed for plastic recycling applications that require multi-stage processing, helping improve melt filtration, material consistency, and granule quality.",
     image: "/products/two-gran.webp",
+    alt: "Two Stage Plastic Granule Making Machine for Recycling",
   },
   {
     slug: "thermocol-eps-granule-machine",
@@ -34,6 +36,7 @@ const products = [
     description:
       "Specially designed for Thermocol and expanded polystyrene (EPS) recycling applications, these machines help process recyclable foam materials into reusable granules for further manufacturing.",
     image: "/products/gran.webp",
+    alt: "Thermocol and EPS Plastic Recycling Granule Machine",
   },
   {
     slug: "mixture-machine",
@@ -41,6 +44,7 @@ const products = [
     description:
       "Built for efficient material mixing, mixture machines help blend plastic raw materials, additives, colours, and other compatible ingredients to support consistent processing and production requirements.",
     image: "/products/mixture.webp",
+    alt: "Industrial Plastic Raw Material Mixture Machine",
   },
   {
     slug: "agglomerator-machine",
@@ -48,6 +52,7 @@ const products = [
     description:
       "Agglomerators are designed to process lightweight plastic films and other suitable plastic waste into denser material, making handling, feeding, and subsequent recycling operations more efficient.",
     image: "/products/agglo.webp",
+    alt: "Plastic Film Recycling Agglomerator Machine",
   },
 ];
 
@@ -72,6 +77,7 @@ export default function ProductSlider() {
     });
 
     observer.observe(section);
+
     return () => observer.disconnect();
   }, []);
 
@@ -94,11 +100,11 @@ export default function ProductSlider() {
               </span>
             </div>
 
-            <h2 className="max-w-[900px] text-[34px]  font-extrabold  leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[42px]">
-             High-Performance Plastic Processing
+            <h2 className="max-w-[900px] text-[34px] font-extrabold leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[42px]">
+              High-Performance Plastic Processing
 
               <span className="mt-1 block text-[#093372]">
-               & Recycling Machinery Manufacturer
+                & Recycling Machinery Manufacturer
               </span>
             </h2>
           </div>
@@ -121,7 +127,10 @@ export default function ProductSlider() {
           onSwiper={(swiper) => {
             swiperRef.current = swiper;
             swiper.autoplay.stop();
-            if (isSectionVisibleRef.current) swiper.autoplay.start();
+
+            if (isSectionVisibleRef.current) {
+              swiper.autoplay.start();
+            }
           }}
           onSlideChange={(swiper) => {
             setActiveIndex(swiper.activeIndex);
@@ -178,9 +187,11 @@ export default function ProductSlider() {
                   {/* PRODUCT IMAGE */}
                   <div className="relative mx-2 mt-2 overflow-hidden rounded-[13px] bg-[#f8f9fb]">
                     <div className="relative flex h-[215px] items-center justify-center overflow-hidden sm:h-[225px]">
+
+                      {/* PRODUCT-SPECIFIC SEO ALT TAG */}
                       <img
                         src={product.image}
-                        alt={product.title}
+                        alt={product.alt || product.title}
                         loading="lazy"
                         className="h-full w-full object-contain p-3 transition-transform duration-700 ease-out group-hover:scale-[1.09]"
                       />
@@ -208,7 +219,7 @@ export default function ProductSlider() {
                     </div>
 
                     {/* ANIMATED PRODUCT TITLE */}
-                    <h3 className="product-title min-h-[42px] text-[15px] font-extrabold  leading-[1.35] tracking-[-0.025em] text-[#25221f] sm:text-[17px]">
+                    <h3 className="product-title min-h-[42px] text-[15px] font-extrabold leading-[1.35] tracking-[-0.025em] text-[#25221f] sm:text-[17px]">
                       <span className="product-title-text">
                         {product.title}
                       </span>
