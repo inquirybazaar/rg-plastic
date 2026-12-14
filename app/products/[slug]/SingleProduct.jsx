@@ -87,7 +87,7 @@ export default function SingleProduct({ product }) {
       <div className="relative h-[500px] w-full overflow-hidden rounded-xl border border-slate-200 bg-white sm:h-[400px] ">
         <Image
           src={current.src}
-          alt={`${product.name}: ${current.label}`}
+          alt={current.alt}
           fill
           priority
           sizes="(max-width: 1024px) 100vw, 65vw"

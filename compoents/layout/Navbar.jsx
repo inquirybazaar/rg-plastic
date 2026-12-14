@@ -87,7 +87,7 @@ export default function Navbar() {
               >
                 <Image
                   src="/dharam.webp"
-                  alt="Dharam Engg Work - Plastic Recycling Machines"
+                  alt="Dharam Engg. Works"
                   width={190}
                   height={70}
                   priority

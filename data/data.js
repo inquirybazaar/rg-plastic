@@ -15,7 +15,7 @@ export const products = [
     images: [
       {
         src: "/products/Vented.webp",
-        alt: "Vented Extruder Granule Machine by Dharam Engg Work",
+        alt: "Vented Extruder Granule Machine for Plastic Recycling",
         label: "Machine view",
       },
     ],
@@ -198,7 +198,7 @@ export const products = [
     images: [
       {
         src: "/products/two-gran.webp",
-        alt: "Two Stage Granule Machine by Dharam Engg Work",
+        alt: "Two Stage Plastic Granule Making Machine",
         label: "Machine view",
       },
 
@@ -381,7 +381,7 @@ export const products = [
     images: [
       {
         src: "/products/gran.webp",
-        alt: "Thermocol and EPS Recycling Granule Machine by Dharam Engg Work",
+        alt: "Thermocol EPS Recycling and Granule Making Machine",
         label: "Machine view",
       },
 
@@ -544,7 +544,7 @@ export const products = [
     images: [
       {
         src: "/products/mixture.webp",
-        alt: "Industrial Mixture Machine by Dharam Engg Work",
+        alt: "Industrial Plastic Raw Material Mixture Machine",
         label: "Machine view",
       },
     ],
@@ -728,7 +728,7 @@ export const products = [
     images: [
       {
         src: "/products/agglo.webp",
-        alt: "Agglomerator Machine by Dharam Engg Work",
+        alt: "Plastic Waste Recycling Agglomerator Machine",
       },
     ],
 
@@ -911,7 +911,7 @@ export const products = [
     images: [
       {
         src: "/products/hyrdo.webp",
-        alt: "Hydro Machine by Dharam Engg Work",
+        alt: "Industrial Hydro Machine for Plastic Recycling",
         label: "Machine view",
       },
     ],
@@ -1081,7 +1081,7 @@ export const products = [
     images: [
       {
         src: "/products/cast.webp",
-        alt: "Cast Washing Machine by Dharam Engg Work",
+        alt: "Industrial Plastic Cast Washing Machine",
         label: "Machine view",
       },
 
@@ -1249,7 +1249,7 @@ export const products = [
     images: [
       {
         src: "/products/grinder.webp",
-        alt: "Plastic Grinder Machine by Dharam Engg Work",
+        alt: "Plastic Scrap Grinder and Crusher Machine",
         label: "Machine view",
       },
 
@@ -1424,7 +1424,7 @@ export const products = [
     images: [
       {
         src: "/products/plastic-washing.webp",
-        alt: "Plastic Washing Line and Drying Unit by Dharam Engg Work",
+        alt: "Plastic Recycling Washing Line and Drying Unit",
         label: "Complete washing line",
       },
 
@@ -1608,7 +1608,7 @@ export const products = [
     images: [
       {
         src: "/products/dust-separator.webp",
-        alt: "Dust Separator Machine by Dharam Engg Work",
+        alt: "Industrial Dust Separator Machine for Plastic Processing",
         label: "Machine view",
       },
 
@@ -1772,7 +1772,7 @@ export const products = [
     images: [
       {
         src: "/products/pvc-pipe.webp",
-        alt: "PVC Pipe Machine by Dharam Engg Work",
+        alt: "PVC Pipe Extrusion and Manufacturing Machine",
         label: "Machine view",
       },
 
@@ -1948,7 +1948,7 @@ export const products = [
     images: [
       {
         src: "/products/garden-pipe.webp",
-        alt: "PVC Garden Pipe Machine by Dharam Engg Work",
+        alt: "PVC Garden Pipe Manufacturing Machine",
         label: "Machine view",
       },
 
@@ -2125,7 +2125,7 @@ export const products = [
     images: [
       {
         src: "/products/d2.webp",
-        alt: "D2 Grinder Machine by Dharam Engg Work",
+        alt: "D2 Industrial Plastic Scrap Grinder Machine",
         label: "Machine view",
       },
 
@@ -2302,7 +2302,7 @@ export const products = [
 
     isActive: true,
   },
-  {
+  { 
     name: "HDPE Pipe Machine",
     slug: "hdpe-pipe-machine",
     model: "DEW Series",
@@ -2318,7 +2318,7 @@ export const products = [
     images: [
       {
         src: "/products/hdpe.webp",
-        alt: "HDPE Pipe Machine by Dharam Engg Work",
+        alt: "HDPE Pipe Extrusion Machine Manufacturer in India",
         label: "Machine view",
       },
 
@@ -2501,7 +2501,7 @@ export const products = [
     images: [
       {
         src: "/products/agri.webp",
-        alt: "Agriculture Pipe Machine by Dharam Engg Work",
+        alt: "Agricultural Plastic Pipe Manufacturing Machine",
         label: "Agriculture Pipe Machine",
       },
 
@@ -2709,7 +2709,7 @@ export const products = [
     images: [
       {
         src: "/products/suction.webp",
-        alt: "PVC Suction Hose Pipe Plant Without Mixture by Dharam Engg Work",
+        alt: "PVC Suction Hose Pipe Manufacturing Plant",
         label: "PVC Suction Hose Pipe Plant",
       },
 
@@ -2934,7 +2934,7 @@ export const products = [
     images: [
       {
         src: "/products/bred.webp",
-        alt: "Braided Pipe Machine DEWAG 75 × 75 by Dharam Engg Work",
+        alt: "Industrial Plastic Braided Pipe Manufacturing Machine",
         label: "Braided Pipe Machine",
       },
 
@@ -3213,7 +3213,7 @@ export const products = [
     images: [
       {
         src: "/products/t-die.webp",
-        alt: "T Die Sheet Line Machine by Dharam Engg Work",
+        alt: "T Die Plastic Sheet Extrusion Line Machine",
         label: "T Die Sheet Line Machine",
       },
 
@@ -3434,7 +3434,7 @@ export const products = [
     images: [
       {
         src: "/products/tarpaulin.webp",
-        alt: "Tarpaulin Machine by Dharam Engg Work",
+        alt: "Plastic Tarpaulin Manufacturing Machine",
         label: "Tarpaulin Machine",
       },
 
@@ -3661,7 +3661,7 @@ export const products = [
     images: [
       {
         src: "/products/twin-screw.webp",
-        alt: "Twin Screw Pipe Machine by Dharam Engg Work",
+        alt: "Twin Screw Plastic Pipe Extrusion Machine",
         label: "Twin Screw Pipe Machine",
       },
 
@@ -3878,7 +3878,7 @@ export const products = [
     images: [
       {
         src: "/products/sutli.webp",
-        alt: "Plastic Sutli Making Machine by Dharam Engg Work",
+        alt: "Plastic Sutli and Twine Making Machine",
         label: "Sutli Machine",
       },
 
@@ -4117,7 +4117,7 @@ export const products = [
     images: [
       {
         src: "/products/box.webp",
-        alt: "Box Strapping Machine Plant by Dharam Engg Work",
+        alt: "Plastic Box Strapping Manufacturing Machine Plant",
         label: "Box Strapping Machine Plant",
       },
 
@@ -4331,7 +4331,7 @@ export const products = [
     images: [
       {
         src: "/products/hot-cold.webp",
-        alt: "Hot and Cold Mixture Machine by Dharam Engg Work",
+        alt: "Industrial Hot and Cold Plastic Mixture Machine",
         label: "Hot and Cold Mixture Machine",
       },
 
@@ -4525,7 +4525,7 @@ export const products = [
     images: [
       {
         src: "/products/mono2.webp",
-        alt: "Monolayer HDPE, LDPE and LLDPE Film Machine by Dharam Engg Work",
+        alt: "Monolayer HDPE LDPE LLDPE Plastic Film Extrusion Machine",
         label: "Monolayer Film Machine",
       },
     ],
@@ -4751,7 +4751,7 @@ export const products = [
     images: [
       {
         src: "/products/aba-machine.webp",
-        alt: "ABA Film Machine by Dharam Engg Work",
+        alt: "ABA Multilayer Plastic Film Extrusion Machine",
         label: "ABA Film Machine",
       },
     ],
@@ -4974,7 +4974,7 @@ export const products = [
     images: [
       {
         src: "/products/ldpe-flim.webp",
-        alt: "LDPE Film Extrusion Machine by Dharam Engg Work",
+        alt: "LDPE Plastic Film Making and Extrusion Machine",
         label: "LDPE Film Machine",
       },
 
@@ -5195,7 +5195,7 @@ export const products = [
     images: [
       {
         src: "/products/hm-mini.webp",
-        alt: "DEW HM 45 Mini Film Extrusion Machine by Dharam Engg Work",
+        alt: "HM Mini Plastic Processing Machine",
         label: "HM Mini Machine",
       },
 

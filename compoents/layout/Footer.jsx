@@ -42,7 +42,7 @@ export default function Footer() {
             >
               <Image
                 src="/dharam.webp"
-                alt="RG Plastic - Plastic Processing and Recycling Machines"
+                alt="Dharam Engg. Works"
                 width={190}
                 height={70}
                 className="h-auto w-[155px] object-contain"

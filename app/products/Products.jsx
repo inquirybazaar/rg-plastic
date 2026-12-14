@@ -200,7 +200,7 @@ function ProductCard({ product }) {
 
         <Image
           src={product.images[0].src}
-          alt={product.name}
+          alt={product.images[0].alt}
           height={100}
           width={100}
           unoptimized
