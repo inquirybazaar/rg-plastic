@@ -35,7 +35,7 @@ export default function AboutSection() {
         {/* =================================================
             MAIN LAYOUT
         ================================================== */}
-        <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+        <div className="grid items-center gap-5 lg:grid-cols-12 lg:gap-16">
 
           {/* =================================================
               LEFT IMAGE
@@ -77,7 +77,7 @@ export default function AboutSection() {
           <HomeReveal className="relative z-20 lg:col-span-6 lg:-ml-20 xl:-ml-28" delay={0.12}>
 
             {/* Black content card */}
-            <div className="relative overflow-hidden rounded-[16px] bg-[#e9edf5] p-7 shadow-[0_22px_55px_rgba(0,0,0,0.18)] sm:p-9 lg:p-10 ">
+            <div className="relative overflow-hidden rounded-[16px] bg-[#e9edf5] p-5 shadow-[0_22px_55px_rgba(0,0,0,0.18)] sm:p-9 lg:p-10 ">
 
               {/* Decorative teal glow */}
               <div className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full bg-[#008f82]/10 blur-3xl" />
@@ -90,7 +90,7 @@ export default function AboutSection() {
               </div>
 
               {/* Heading */}
-              <h2 className="relative max-w-full text-[31px] font-extrabold  leading-[1.08] tracking-[-0.025em] text-[#0d2461] sm:text-[39px]  ">
+              <h2 className="relative max-w-full text-2xl font-extrabold  leading-[1.08] tracking-[-0.025em] text-[#0d2461] sm:text-[39px]  ">
                 Leading Plastic Processing {" "}
                 <span className=" text-[#0d2461]">
                   & Recycling Machinery Manufacturer
@@ -98,7 +98,7 @@ export default function AboutSection() {
               </h2>
 
               {/* Divider */}
-              <div className="relative my-6 h-px w-14 bg-[#0d2461]" />
+              <div className="relative my-2 md:my-6 h-px w-14 bg-[#0d2461]" />
 
               {/* Description */}
               <div className="relative max-w-[620px] space-y-4 text-[13px] leading-6 text-black sm:text-[14px] sm:leading-6">

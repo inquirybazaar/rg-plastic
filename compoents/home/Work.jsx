@@ -68,13 +68,13 @@ export default function Work() {
             How We Work
           </div>
 
-          <h2 className="text-[34px] font-extrabold  leading-[1.05] tracking-[-0.035em] text-[#061A2A] sm:text-[44px] lg:text-[52px]">
+          <h2 className="text-2xl font-extrabold  leading-[1.05] tracking-[-0.035em] text-[#061A2A] sm:text-[44px] lg:text-[52px]">
            Our Plastic Processing & 
 {" "}
             <span className="text-[#0d2461]">Recycling Machinery Manufacturing Process</span>
           </h2>
 
-          <p className="mx-auto mt-4 max-w-7xl text-[13px] leading-6 text-slate-600 sm:text-[14px] sm:leading-6">
+          <p className="mx-auto mt-4 max-w-7xl text-[12px] leading-6 text-slate-600 sm:text-[14px] sm:leading-6">
             At Dharam Engg. Works, we manufacture high-quality machinery for plastics processing and recycling. Operating since 1979, we specialize in equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, and automated washing lines. With a team of skilled professionals, robust construction, and efficient technical solutions, we provide reliable machinery and comprehensive after-sales support, catering to the diverse needs of the industry.
 
           </p>
@@ -95,7 +95,7 @@ export default function Work() {
               <HomeReveal
                 key={step.number}
                 delay={index * 0.1}
-                className={`group relative px-5 py-5 sm:px-6 lg:px-7 ${index !== processSteps.length - 1
+                className={`group relative p-4 sm:px-6 lg:px-7 ${index !== processSteps.length - 1
                     ? "border-b border-slate-200 sm:border-b-0 lg:border-r"
                     : ""
                   }`}
@@ -145,17 +145,17 @@ export default function Work() {
                 <div className="relative">
 
                   {/* Icon */}
-                  <div className="mb-5 flex h-9 w-9 items-center justify-center rounded-lg border border-[#00356B]/10 bg-[#00356B]/[0.04] text-[#00356B]/70 transition-all duration-300 group-hover:border-[#00356B]/30 group-hover:bg-[#00356B]/10 group-hover:text-[#00356B]">
+                  <div className="mb-2 md:mb-5 flex h-9 w-9 items-center justify-center rounded-lg border border-[#00356B]/10 bg-[#00356B]/[0.04] text-[#00356B]/70 transition-all duration-300 group-hover:border-[#00356B]/30 group-hover:bg-[#00356B]/10 group-hover:text-[#00356B]">
                     <Icon className="text-[16px]" />
                   </div>
 
                   {/* Title */}
-                  <h3 className="max-w-[250px] text-[12px] font-extrabold  leading-5 tracking-[0.05em] text-[#061A2A] transition-colors duration-300 group-hover:text-[#00356B] sm:text-[17px]">
+                  <h3 className="max-w-[250px] text-[12px] font-extrabold  leading-4 md:leading-5 tracking-[0.05em] text-[#061A2A] transition-colors duration-300 group-hover:text-[#00356B] sm:text-[17px]">
                     {step.title}
                   </h3>
 
                   {/* Description */}
-                  <p className="mt-3 max-w-[270px] text-[11px] leading-5 text-slate-600 transition-colors duration-300 group-hover:text-slate-800 sm:text-[12px]">
+                  <p className="mt-1 md:mt-3 max-w-[270px] text-[11px] leading-4 md:leading-5 text-slate-600 transition-colors duration-300 group-hover:text-slate-800 sm:text-[12px]">
                     {step.description}
                   </p>
 
@@ -191,10 +191,10 @@ export default function Work() {
         {/* =================================================
             CTA
         ================================================== */}
-        <div className="mt-14 flex justify-center">
+        <div className="mt-0 md:mt-14 flex justify-center">
           <Link
             href="/contact"
-            className="group inline-flex h-12 items-center gap-3 rounded-md bg-[#00356B] px-6 text-[12px] font-bold uppercase tracking-[0.05em] text-white shadow-[0_8px_25px_rgba(0,53,107,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#061A2A] hover:shadow-[0_12px_32px_rgba(0,53,107,0.25)]"
+            className="group inline-flex h-12 items-center gap-3 rounded-md bg-[#00356B] px-6 text-[10px] md:text-[12px] font-bold uppercase tracking-[0.05em] text-white shadow-[0_8px_25px_rgba(0,53,107,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#061A2A] hover:shadow-[0_12px_32px_rgba(0,53,107,0.25)]"
           >
             <span>Contact Us for Plant Processing Machinery</span>
 

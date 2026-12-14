@@ -85,7 +85,7 @@ export default function ProductSlider() {
     <section
       ref={sectionRef}
       id="products"
-      className="relative overflow-hidden bg-[#fff] py-12 sm:pt-13 sm:pb-5"
+      className="relative overflow-hidden bg-[#fff] py-6 sm:pt-13 sm:pb-5"
     >
       <div className="mx-auto max-w-[1440px] px-4 sm:px-6 lg:px-10">
 
@@ -100,7 +100,7 @@ export default function ProductSlider() {
               </span>
             </div>
 
-            <h2 className="max-w-[900px] text-[34px] font-extrabold leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[42px]">
+            <h2 className="max-w-[900px] text-2xl font-extrabold leading-[1.08] tracking-[-0.045em] text-[#25221f] sm:text-[42px]">
               High-Performance Plastic Processing
 
               <span className="mt-1 block text-[#093372]">
@@ -219,7 +219,7 @@ export default function ProductSlider() {
                     </div>
 
                     {/* ANIMATED PRODUCT TITLE */}
-                    <h3 className="product-title min-h-[42px] text-[15px] font-extrabold leading-[1.35] tracking-[-0.025em] text-[#25221f] sm:text-[17px]">
+                    <h3 className="product-title  text-[15px] font-extrabold leading-[1.35] tracking-[-0.025em] text-[#25221f] sm:text-[17px]">
                       <span className="product-title-text">
                         {product.title}
                       </span>
