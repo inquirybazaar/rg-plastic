@@ -4,7 +4,7 @@ import Link from "next/link";
 import HomeReveal from "./HomeReveal";
 import {
   FiArrowRight,
-  FiAward,
+
   FiCheckCircle,
 } from "react-icons/fi";
 
@@ -49,8 +49,8 @@ export default function AboutSection() {
             <div className="relative z-10 overflow-hidden rounded-[18px] sm:rounded-[22px]">
               <div className="aspect-[4/4] overflow-hidden bg-[#edf3f1]">
                 <img
-                  src="https://media.istockphoto.com/id/140452780/photo/factory-molding-machine.jpg?s=612x612&w=0&k=20&c=WvYsHIxu3HAAMmehcxEWGSqZCMG46X1lOVUWgFomSI8="
-                  alt="Texmo Precision Machinery manufacturing facility"
+                  src="/about.jpg"
+                  alt="Plastic Processing Machinery Manufacturing Facility in India"
                   className="h-full w-full object-cover transition-transform duration-700 hover:scale-[1.025]"
                 />
               </div>

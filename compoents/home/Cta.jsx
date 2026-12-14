@@ -79,7 +79,7 @@ export default function Cta() {
 
                   {/* Description */}
                   <p className="mt-5 max-w-lg text-[14px]  text-white/75 sm:text-[13px] ">
-                    Share your production requirements, details regarding raw materials, pipe specifications, and intended applications with us. At Dharam Engg. Works, our experienced team will help you select the right plastic processing machinery—including equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, as well as recycling machinery. Our priority is to provide reliable technical solutions characterized by high-quality workmanship, durable construction, and efficiency, tailored to the specific needs of your business.
+Tell us about your production requirements. Dharam Engg. Works offers reliable machinery for plastics processing and recycling, including equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, and recycling systems. Benefit from durable, efficient, and robustly engineered technical solutions tailored to the needs of your business.
                   </p>
 
                   {/* =================================================

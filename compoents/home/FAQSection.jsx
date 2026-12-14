@@ -191,7 +191,7 @@ export default function FAQSection() {
 
   <Image
     src="/faq.avif"
-    alt="Dharam Engineering Works plastic recycling machinery"
+    alt="Dharam Engg. Works Plastic Processing and Recycling Machinery"
     fill
     priority
     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"

@@ -10,7 +10,7 @@ const sections = [
     eyebrow: "WHAT DRIVES US",
     number: "01",
     description:
-      "At Dharam Engg Work, our mission is to provide dependable, efficient and high-performance machinery for the plastic processing industry. We combine technical expertise, quality engineering and customer-focused service to deliver solutions that create long-term value.",
+      "At Dharam Engg. Works, we manufacture reliable machinery for plastics processing and recycling, drawing on over 40 years of industry experience. We prioritize high-quality engineering, durable construction, and efficiency to meet the demands of our clients. Through skilled craftsmanship, continuous innovation, and robust after-sales support, we strive to ensure the complete satisfaction of our customers.",
     points: [
       "Deliver Reliable Machinery",
       "Focus on Quality & Performance",
@@ -25,7 +25,7 @@ const sections = [
     title: "Our Vision",
     eyebrow: "WHERE WE'RE GOING",
     number: "02",
-    description:"Dharam Engg. Works dreams of becoming the trusted name in plastic processing and recycling machinery in India and beyond. Dharam Engg. Works keeps working on ideas, better designs, higher quality parts and machines that run smoother. Dharam Engg. Works builds ties with customers, delivers reliable products and offers solid after‑sales help. With these efforts, Dharam Engg. Works hopes to help the plastic manufacturing and recycling industry grow and thrive everywhere.",    points: [
+    description:"The vision of Dharam Engg. Works is to become a trusted brand in the plastics processing and recycling machinery industry—both in India and globally. Our goal is to provide innovative engineering solutions and high-quality equipment that ensures reliable performance, while offering excellent after-sales support and contributing to the growth of the plastics manufacturing and recycling sector.",    points: [
       "Advancing Plastic Processing Technology",
       "Driving Manufacturing Efficiency",
       "Creating Smarter Solutions",

@@ -14,9 +14,9 @@ import "swiper/css";
 import "swiper/css/effect-fade";
 
 const heroSlides = [
-  { image: "/slide3.png", machineName: "Two Stage Granule Machine" },
-  { image: "/slide-2.webp", machineName: "Vented Extruder Granule Machine" },
-  { image: "/slide-4.webp", machineName: "Agglomerator Machine" },
+  { image: "/slide3.png", machineName: "Two Stage Granule Machine" ,alt:"Plastic Processing and Recycling Machinery Manufacturer in India" },
+  { image: "/slide-2.webp", machineName: "Vented Extruder Granule Machine" , alt:"Industrial Plastic Recycling Machine by Dharam Engg. Works" },
+  { image: "/slide-4.webp", machineName: "Agglomerator Machine", alt:"Plastic Granule Making and Processing Machine" },
 ];
 
 export default function Hero() {
@@ -43,11 +43,11 @@ export default function Hero() {
           onRealIndexChange={(swiper) => setActiveSlideIndex(swiper.realIndex)}
           className="h-full w-full"
         >
-          {heroSlides.map(({ image }, index) => (
+          {heroSlides.map(({ image,alt}, index) => (
             <SwiperSlide key={index} className="h-screen mt-20 w-full">
               <img
                 src={image}
-                alt={`Plastic Recycling Machine ${index + 1}`}
+                alt={alt}
                 className="h-full w-full object-cover object-center"
               />
             </SwiperSlide>

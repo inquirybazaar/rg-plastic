@@ -75,7 +75,9 @@ export default function Work() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-7xl text-[13px] leading-6 text-slate-600 sm:text-[14px] sm:leading-6">
-At Dharam Engg. Works, we prioritize quality throughout the manufacturing process, producing reliable and efficient machinery for plastics processing and recycling. Active since 1979, we combine over 40 years of industry experience with the expertise of skilled technicians and optimized equipment designs. Our product range includes, among others, plastic pelletizing machines, production lines for HDPE, rigid PVC, and LDPE pipes, as well as fully automated washing lines. Every machine is built at our facility in New Delhi under the supervision of qualified specialists. We place a strong emphasis on robust construction, high-quality components, operational efficiency, and the customization of equipment to meet individual client requirements. Through a continuous commitment to improvement and by incorporating feedback from our customers, we consistently enhance the quality of our products and provide reliable after-sales support.          </p>
+            At Dharam Engg. Works, we manufacture high-quality machinery for plastics processing and recycling. Operating since 1979, we specialize in equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, and automated washing lines. With a team of skilled professionals, robust construction, and efficient technical solutions, we provide reliable machinery and comprehensive after-sales support, catering to the diverse needs of the industry.
+
+          </p>
         </div>
 
         {/* =================================================
