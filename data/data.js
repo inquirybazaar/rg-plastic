@@ -4750,7 +4750,7 @@ export const products = [
 
     images: [
       {
-        src: "/products/ABA.webp",
+        src: "/products/aba-machine.webp",
         alt: "ABA Film Machine by Dharam Engg Work",
         label: "ABA Film Machine",
       },
