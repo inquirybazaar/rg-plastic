@@ -91,7 +91,7 @@ export default function SingleProduct({ product }) {
     src={current.src}
     alt={current.alt || product.name}
     fill
-    unoptimized
+   
     priority
     sizes="(max-width: 768px) 100vw, 50vw"
     className="object-contain p-5 sm:p-8 lg:p-10"
@@ -122,7 +122,7 @@ export default function SingleProduct({ product }) {
         alt={img.alt || product.name}
         width={96}
         height={96}
-        unoptimized
+   
         className="h-full w-full object-contain"
       />
     </button>

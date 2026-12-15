@@ -203,7 +203,7 @@ function ProductCard({ product }) {
           alt={product.images[0].alt}
           height={100}
           width={100}
-          unoptimized
+         
           className="object-contain h-full w-full transition duration-700 group-hover:scale-105"
         />
 
