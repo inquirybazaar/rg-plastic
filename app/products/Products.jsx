@@ -37,7 +37,7 @@ export default function Products() {
         {/* Glow */}
         <div className="absolute -right-32 -top-32 h-[500px] w-[500px] rounded-full bg-[#1678B8]/20 blur-[120px]" />
 
-        <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        <div className="relative mt-25 md:mt-0 mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
           <div className="max-w-3xl">
 
@@ -51,7 +51,7 @@ export default function Products() {
             </div>
 
             {/* Heading */}
-            <h1 className="text-5xl font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-7xl">
+            <h1 className="text-3xl font-semibold leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-7xl">
               Machinery built
               <br />
               for{" "}
@@ -66,7 +66,7 @@ export default function Products() {
 
 
           {/* Hero Bottom Stats */}
-          <div className="mt-14 grid max-w-3xl grid-cols-2 border-t border-white/10 sm:grid-cols-4">
+          <div className="mt-5 md:mt-14 grid max-w-3xl grid-cols-2 border-t border-white/10 sm:grid-cols-4">
 
             <HeroStat number={allproducts} label="All Products" />
             <HeroStat number="10+" label="Years Experience" />
@@ -87,7 +87,7 @@ export default function Products() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
           {/* Section Heading */}
-          <div className="mb-12 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+          <div className="mb-5 md:mb-12 flex flex-col justify-between gap-3 md:gap-6 md:flex-row md:items-end">
 
             <div>
 
@@ -101,7 +101,7 @@ export default function Products() {
 
             </div>
 
-            <p className="max-w-md text-sm leading-6 text-gray-500">
+            <p className="max-w-md text-sm md:leading-6 text-gray-500">
               Discover dependable machinery solutions designed for plastic
               recycling, processing and industrial production.
             </p>
@@ -110,7 +110,7 @@ export default function Products() {
 
 
           {/* Product Grid */}
-          <div className="grid gap-6 md:grid-cols-4">
+          <div className="grid gap-4 md:gap-6 md:grid-cols-4">
 
             {products.map((product) => (
               <ProductCard
@@ -128,11 +128,11 @@ export default function Products() {
       {/* =====================================================
           CTA
       ====================================================== */}
-      <section className="pb-20 sm:pb-24 lg:pb-28">
+      <section className="pb-10 sm:pb-14 ">
 
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
 
-          <div className="relative overflow-hidden rounded-[30px] bg-[#0d2461] px-7 py-12 sm:px-10 lg:px-14 lg:py-14">
+          <div className="relative overflow-hidden rounded-[30px] bg-[#0d2461] px-7 py-7 sm:px-10 md:px-14 md:py-14">
 
             {/* Decorative circles */}
             <div className="absolute -right-20 -top-28 h-80 w-80 rounded-full border border-white/10" />
@@ -140,7 +140,7 @@ export default function Products() {
 
             <div className="relative flex flex-col justify-between gap-8 lg:flex-row lg:items-center">
 
-              <div className="max-w-2xl">
+              <div className="max-w-3xl">
 
                 <span className="text-xs font-semibold uppercase tracking-[0.2em] text-white/60">
                   Need a Custom Solution?
@@ -150,7 +150,7 @@ export default function Products() {
                   Let's find the right machinery for your production.
                 </h2>
 
-                <p className="mt-4 max-w-xl text-sm leading-6 text-white/65">
+                <p className="mt-4 max-w-xl text-sm md:leading-6 text-white/65">
                   Tell us about your application, material and production
                   requirements. Our team can help you identify a suitable
                   machinery solution.
@@ -196,7 +196,7 @@ function ProductCard({ product }) {
     <article className="group relative overflow-hidden rounded-[24px] border border-gray-200 bg-white transition-all duration-500 hover:-translate-y-2 hover:border-[#1261A0]/20 hover:shadow-[0_25px_60px_rgba(7,91,150,0.12)]">
 
       {/* IMAGE */}
-      <div className="relative h-[260] overflow-hidden bg-[#fff]">
+      <div className="relative h-[350px] overflow-hidden bg-[#fff]">
 
         <Image
           src={product.images[0].src}
@@ -216,7 +216,7 @@ function ProductCard({ product }) {
 
 
       {/* CONTENT */}
-      <div className="p-6">
+      <div className="p-4 md:p-6">
 
         <div className="flex items-start justify-between gap-4">
 
@@ -243,7 +243,7 @@ function ProductCard({ product }) {
             .toLowerCase()
             .replace(/[^a-z0-9]+/g, "-")
             .replace(/(^-|-$)/g, "")}`}
-          className="group/button mt-7 flex items-center justify-between border-t border-gray-100 pt-5"
+          className="group/button mt-2 md:mt-7 flex items-center justify-between border-t border-gray-100 pt-3 md:pt-5"
         >
 
           <span className="text-sm font-semibold text-[#0d2461]">
@@ -275,7 +275,7 @@ function ProductCard({ product }) {
 
 function HeroStat({ number, label }) {
   return (
-    <div className="group relative isolate px-2 py-5 first:pl-0">
+    <div className="group relative isolate px-2 py-3 md:py-5 first:pl-0">
 
       {/* 3D Card */}
       <div
@@ -283,7 +283,8 @@ function HeroStat({ number, label }) {
           relative overflow-hidden rounded-xl
           border border-white/10
           bg-gradient-to-br from-white/[0.12] via-white/[0.05] to-white/[0.01]
-          px-5 py-5
+          p-3
+          md:px-5 md:py-5
           shadow-[0_12px_30px_rgba(0,0,0,0.25),inset_0_1px_0_rgba(255,255,255,0.15)]
           backdrop-blur-md
           transition-all duration-500 ease-out
