@@ -345,11 +345,11 @@ export default function SingleProduct({ product }) {
             intro="From the factory floor to the server room, one generator size covers many jobs."
           />
 
-          <div className="mt-6 md:mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-6 md:mt-8 grid gap-5  md:gap-2 sm:grid-cols-2 lg:grid-cols-6">
             {product.applications.map((a, index) => (
               <div
                 key={a.title}
-                className="group rounded-xl border border-slate-200 bg-white p-4 md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0878D1] hover:shadow-lg"
+                className="group rounded-xl border border-slate-200 bg-white p-4 md:p-5 transition-all duration-300 hover:-translate-y-1 hover:border-[#0878D1] hover:shadow-lg"
               >
                 <div className="mb-3 md:mb-5 flex h-10 w-10 items-center justify-center rounded-lg bg-[#0d2461] text-sm font-bold text-white">
                   {String(index + 1).padStart(2, "0")}
