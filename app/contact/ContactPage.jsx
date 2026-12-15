@@ -1,9 +1,89 @@
 "use client";
 
-import { ArrowRight, Mail, Phone, MapPin, Clock3, Factory, CheckCircle2 } from "lucide-react";
+import { useState, useRef } from "react";
+import axios from "axios";
+import { Loader2, AlertCircle, ArrowRight, Mail, Phone, MapPin, Clock3, Factory, CheckCircle2 } from "lucide-react";
 
+
+const productList = [
+  "Vented Extruder Granule Machine",
+  "Two Stage Granule Machine",
+  "Granule Machine for Thermocol & EPS Recycling",
+  "Mixture Machine",
+  "Agglomerator Machine",
+  "Hydro Machine",
+  "Monolayer HDPE / LDPE / LLDPE Film Machine",
+  "ABA Film Machine",
+  "Cast Washing Machine",
+  "Grinder Machine / Plastic Crusher",
+  "Plastic Washing Line & Drying Unit",
+  "Dust Separator Machine",
+  "PVC Pipe Machine",
+  "PVC Garden Pipe Machine",
+  "D2 Grinder Machine",
+  "HDPE Pipe Machine",
+  "Agriculture Pipe Machine",
+  "PVC Suction Hose Pipe Plant Without Mixture",
+  "Braided Pipe Machine",
+  "T Die Sheet Line Machine",
+  "Tarpaulin Machine",
+  "Twin Screw Pipe Machine",
+  "Sutli Machine",
+  "Box Strapping Machine Plant",
+  "Hot and Cold Mixture Machine",
+  "LDPE Film Machine",
+  "HM Mini Machine"
+];
 
 export default function ContactPage() {
+  const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
+  const [error, setError] = useState("");
+  const submitting = useRef(false);
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (submitting.current) return;
+    const form = e.currentTarget;
+    const fields = new FormData(form);
+    const get = (key) => String(fields.get(key) || "").trim();
+    if (!["name", "phone", "email", "product", "message"].every(get)) {
+      setSuccess(false);
+      setError("Please complete all required fields.");
+      return;
+    }
+    submitting.current = true;
+    setLoading(true);
+    setError("");
+    setSuccess(false);
+    try {
+      const websiteUrl = window.location.hostname + window.location.pathname;
+      const payload = {
+        platform: websiteUrl || "Dharam Engg Works Contact Form",
+        platformEmail: "info@dharamenggwork.com",
+        supplierToken: "N/A",
+        name: get("name"),
+        phone: get("phone"),
+        email: get("email") || "N/A",
+        place: "N/A",
+        product: get("product"),
+        message: get("message") || "N/A",
+      };
+      const { data } = await axios.post("https://brandbnalo.com/api/form/add", payload);
+      if (data?.success) {
+        form.reset();
+        setSuccess(true);
+      } else {
+        setError(data?.message || "Submission failed. Please try again.");
+      }
+    } catch (err) {
+      setError(err?.response?.data?.message || "Something went wrong. Please try again.");
+    } finally {
+      submitting.current = false;
+      setLoading(false);
+    }
+  };
+
   return (
     <main className="bg-white text-[#111]">
       {/* =====================================================
@@ -242,7 +322,7 @@ export default function ContactPage() {
                   01{" "}
                 </div>{" "}
               </div>{" "}
-              <form className="space-y-4 md:space-y-7">
+              <form onSubmit={handleSubmit} onChange={() => { setError(""); setSuccess(false); }} className="space-y-4 md:space-y-7">
                 {" "}
                 {/* ================================================= NAME + PHONE ================================================= */}{" "}
                 <div className="grid gap-4 md:gap-7 sm:grid-cols-2">
@@ -255,6 +335,9 @@ export default function ContactPage() {
                     </label>{" "}
                     <input
                       type="text"
+                      name="name"
+                      required
+                      disabled={loading}
                       placeholder="Your name"
                       className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
@@ -267,6 +350,9 @@ export default function ContactPage() {
                     </label>{" "}
                     <input
                       type="tel"
+                      name="phone"
+                      required
+                      disabled={loading}
                       placeholder="+91 9876543210"
                       className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
@@ -283,6 +369,9 @@ export default function ContactPage() {
                     </label>{" "}
                     <input
                       type="email"
+                      name="email"
+                      required
+                      disabled={loading}
                       placeholder="you@example.com"
                       className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
@@ -291,9 +380,12 @@ export default function ContactPage() {
                     {" "}
                     <label className="mb-2 block text-[11px] font-semibold uppercase tracking-wider text-gray-500">
                       {" "}
-                      Product / Machine{" "}
+                      Product / Machine *{" "}
                     </label>{" "}
                     <select
+                      name="product"
+                      required
+                      disabled={loading}
                       defaultValue=""
                       className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-500 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     >
@@ -302,11 +394,10 @@ export default function ContactPage() {
                         {" "}
                         Select a product{" "}
                       </option>{" "}
-                      <option>Plastic Granules Making Machine</option>{" "}
-                      <option>Scrap Grinder Machine</option>{" "}
-                      <option>Plastic Extrusion Machine</option>{" "}
-                      <option>Recycling Machine</option>{" "}
-                      <option>Other</option>{" "}
+                      {productList.map((product) => (
+                        <option key={product} value={product}>{product}</option>
+                      ))}
+                      <option value="Other">Other</option>
                     </select>{" "}
                   </div>{" "}
                 </div>{" "}
@@ -318,6 +409,9 @@ export default function ContactPage() {
                     Your Requirement *{" "}
                   </label>{" "}
                   <textarea
+                    name="message"
+                    required
+                    disabled={loading}
                     rows={4}
                     placeholder="Tell us about your machinery requirement..."
                     className="w-full resize-none rounded-xl border border-gray-200 bg-gray-50/60 px-4 py-3.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
@@ -333,19 +427,32 @@ export default function ContactPage() {
                   </p>{" "}
                   <button
                     type="submit"
-                    className="group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#0d2461] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#1261A0]/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0d2461] hover:shadow-xl hover:shadow-[#0d2461]/25"
+                    disabled={loading}
+                    className="disabled:opacity-60 disabled:cursor-not-allowed group inline-flex shrink-0 items-center justify-center gap-3 rounded-full bg-[#0d2461] px-7 py-3.5 text-sm font-semibold text-white shadow-lg shadow-[#1261A0]/20 transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#0d2461] hover:shadow-xl hover:shadow-[#0d2461]/25"
                   >
                     {" "}
-                    Send Enquiry{" "}
+                    {loading ? "Submitting..." : "Send Enquiry"}{" "}
                     <span className="flex h-7 w-7 items-center justify-center rounded-full bg-white/15">
                       {" "}
-                      <ArrowRight
+                      {loading ? <Loader2 size={15} className="animate-spin" /> : <ArrowRight
                         size={15}
                         className="transition-transform duration-300 group-hover:translate-x-1"
-                      />{" "}
+                      />}{" "}
                     </span>{" "}
                   </button>{" "}
                 </div>{" "}
+                {success && (
+                  <div role="status" className="flex items-center gap-3 rounded-xl border border-green-200 bg-green-50 p-4 text-sm text-green-800">
+                    <CheckCircle2 className="shrink-0" size={20} />
+                    Enquiry submitted successfully. Our team will contact you shortly.
+                  </div>
+                )}
+                {error && (
+                  <div role="alert" className="flex items-center gap-3 rounded-xl border border-red-200 bg-red-50 p-4 text-sm text-red-800">
+                    <AlertCircle className="shrink-0" size={20} />
+                    {error}
+                  </div>
+                )}
               </form>{" "}
             </div>{" "}
           </div>{" "}

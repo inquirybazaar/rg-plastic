@@ -31,7 +31,7 @@ const products = [
     alt: "Two Stage Plastic Granule Making Machine for Recycling",
   },
   {
-    slug: "thermocol-eps-granule-machine",
+    slug: "granule-machine-thermocol-eps-recycling",
     title: "Granule Machine for Thermocol & EPS Recycling",
     description:
       "Specially designed for Thermocol and expanded polystyrene (EPS) recycling applications, these machines help process recyclable foam materials into reusable granules for further manufacturing.",

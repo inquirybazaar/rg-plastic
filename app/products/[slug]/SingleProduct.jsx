@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import axios from "axios";
 import Image from "next/image";
 import Link from "next/link";
 import { FaWhatsapp } from "react-icons/fa";
@@ -8,6 +9,36 @@ import { FileDown, Send } from "lucide-react";
 import PopupForm from "@/compoents/PopupForm";
 
 /* Palette: ink #0B2233 · steel #EDF1F4 · paper #FFFFFF · brand #0878D1 · signal #F2A81D */
+
+const productList = [
+  "Vented Extruder Granule Machine",
+  "Two Stage Granule Machine",
+  "Granule Machine for Thermocol & EPS Recycling",
+  "Mixture Machine",
+  "Agglomerator Machine",
+  "Hydro Machine",
+  "Monolayer HDPE / LDPE / LLDPE Film Machine",
+  "ABA Film Machine",
+  "Cast Washing Machine",
+  "Grinder Machine / Plastic Crusher",
+  "Plastic Washing Line & Drying Unit",
+  "Dust Separator Machine",
+  "PVC Pipe Machine",
+  "PVC Garden Pipe Machine",
+  "D2 Grinder Machine",
+  "HDPE Pipe Machine",
+  "Agriculture Pipe Machine",
+  "PVC Suction Hose Pipe Plant Without Mixture",
+  "Braided Pipe Machine",
+  "T Die Sheet Line Machine",
+  "Tarpaulin Machine",
+  "Twin Screw Pipe Machine",
+  "Sutli Machine",
+  "Box Strapping Machine Plant",
+  "Hot and Cold Mixture Machine",
+  "LDPE Film Machine",
+  "HM Mini Machine"
+];
 
 const sections = [
   ["overview", "Overview"],
@@ -41,11 +72,38 @@ function Heading({ title, intro, light }) {
 }
 
 export default function SingleProduct({ product }) {
-  console.log(product)
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   const [active, setActive] = useState(0);
   const [sent, setSent] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
+  const options = [...new Set([...productList, product.name].filter(Boolean))];
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    if (loading) return;
+    const form = e.currentTarget;
+    const fields = new FormData(form);
+    const get = (key) => String(fields.get(key) || "").trim();
+    setLoading(true);
+    setError("");
+    try {
+      const { data } = await axios.post("https://brandbnalo.com/api/form/add", {
+        platform: window.location.hostname + window.location.pathname || "Dharam Engg Works Product Form",
+       platformEmail: "manishkumarstudent87@gmail.com",
+        supplierToken: "N/A",
+        name: get("name"), phone: get("phone"), email: get("email") || "N/A",
+        place: "N/A", product: get("product"), message: get("message") || "N/A",
+      });
+      if (data?.success) {
+        form.reset();
+        setSent(true);
+      } else setError(data?.message || "Submission failed. Please try again.");
+    } catch (err) {
+      setError(err?.response?.data?.message || "Something went wrong. Please try again.");
+    } finally { setLoading(false); }
+  };
   const current = product.images[active];
 
   return (
@@ -395,10 +453,7 @@ export default function SingleProduct({ product }) {
           </div>
 
           <form
-            onSubmit={(e) => {
-              e.preventDefault();
-              setSent(true);
-            }}
+            onSubmit={handleSubmit}
             className="rounded-xl bg-white p-6 text-[#0B2233] sm:p-8"
           >
             {sent ? (
@@ -407,12 +462,20 @@ export default function SingleProduct({ product }) {
                 <p className="mt-2 text-sm text-slate-600">
                   Our team will contact you shortly with your quote.
                 </p>
+                <button type="button" onClick={() => setSent(false)} className="mt-5 text-sm font-semibold text-[#0878D1]">Send another enquiry</button>
               </div>
             ) : (
               <>
                 <div className="grid gap-3 md:gap-4 sm:grid-cols-2">
                   <Field label="Your name" name="name" required placeholder="Name" />
-                  <Field label="Company" name="company" placeholder="Company Name" />
+                  <label className="block min-w-0 text-sm font-medium">
+                    Product <span className="text-[#0878D1]">*</span>
+                    <select key={product.slug || product.name} name="product" defaultValue={product.name || ""} required disabled={loading} className={`mt-1.5 w-full min-w-0 truncate rounded-lg border border-slate-300 px-4 py-3 text-sm ${focus}`}>
+                      <option value="" disabled>Select a product</option>
+                      {options.map((name) => <option key={name} value={name}>{name}</option>)}
+                      <option value="Other">Other</option>
+                    </select>
+                  </label>
                   <Field
                     label="Email"
                     name="email"
@@ -437,21 +500,25 @@ export default function SingleProduct({ product }) {
                     className={`mt-1.5 w-full resize-none rounded-lg border border-slate-300 px-4 py-3 text-sm placeholder:text-slate-400 ${focus}`}
                   />
                 </label>
+                {error && <p role="alert" className="mt-3 rounded-lg bg-red-50 p-3 text-sm text-red-700">{error}</p>}
                 <button
+                  disabled={loading}
                   type="submit"
                   className={`mt-5 w-full rounded-lg bg-[#0B2233] px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-[#0878D1] sm:w-auto ${focus}`}
                 >
-                  Send enquiry
+                  {loading ? "Submitting..." : "Send enquiry"}
                 </button>
               </>
             )}
           </form>
         </div>
       </section>
-      <PopupForm
+      {isPopupOpen && <PopupForm
+        key={product.slug || product.name}
         isOpen={isPopupOpen}
+        selectedProduct={product.name}
         onClose={() => setIsPopupOpen(false)}
-      />
+      />}
     </main>
   );
 }
