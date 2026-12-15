@@ -31,7 +31,7 @@ function Heading({ title, intro, light }) {
       </h2>
       {intro && (
         <p
-          className={`mt-4 text-[15px] leading-7 ${light ? "text-white/70" : "text-slate-600"}`}
+          className={`mt-3 md:mt-4 text-[15px] md:leading-7 ${light ? "text-white/70" : "text-slate-600"}`}
         >
           {intro}
         </p>
@@ -55,7 +55,7 @@ export default function SingleProduct({ product }) {
         aria-label="Breadcrumb"
         className="border-b border-slate-200 bg-[#EDF1F4] pt-10"
       >
-        <ol className="mx-auto mt-5 flex max-w-[1360px] flex-wrap items-center gap-2 px-5 py-3.5 text-[13px] text-slate-600 sm:px-8 lg:px-8">
+        <ol className="mx-auto mt-2 md:mt-5 flex max-w-[1360px] flex-wrap items-center gap-2 px-5 py-3.5 text-[13px] text-slate-600 sm:px-8 lg:px-8">
           {[
             ["Home", "/"],
             ["Products", "/products"],
@@ -79,10 +79,10 @@ export default function SingleProduct({ product }) {
       {/* Hero */}
     
 <section className="bg-[#EDF1F4]">
-  <div className="mx-auto grid max-w-[1440px] gap-10 px-5 pb-14 pt-8 sm:px-8 md:grid-cols-2 md:gap-12 md:px-8 md:pb-11 md:pt-5">
+  <div className="mx-auto grid max-w-[1440px] gap-3 px-3 pb-7 pt-2 sm:px-8 md:grid-cols-2 md:gap-12 md:px-8 md:pb-11 md:pt-5">
 
     {/* Gallery */}
-    <div className="flex min-w-0 flex-col gap-4">
+    <div className="flex min-w-0 flex-col gap-2 md:gap-4">
 
       {/* Main Image */}
     <div className="relative h-[300px] w-full overflow-hidden rounded-xl border border-slate-200 bg-white sm:h-[400px] lg:h-[500px]">
@@ -97,7 +97,7 @@ export default function SingleProduct({ product }) {
     className="object-contain p-5 sm:p-8 lg:p-10"
   />
 
-  <span className="absolute bottom-5 left-5 rounded bg-[#0B2233] px-3 py-1.5 text-xs font-medium text-white">
+  <span className="absolute bottom-3 left-3 rounded bg-[#0B2233] px-3 py-1.5 text-xs font-medium text-white">
     {current.label}
   </span>
 </div>
@@ -132,11 +132,11 @@ export default function SingleProduct({ product }) {
 
     {/* Product Information */}
     <div className="flex flex-col justify-start">
-      <h1 className="mt-3 text-5xl font-extrabold leading-[.95] tracking-tight sm:text-6xl">
+      <h1 className="mt-3 text-3xl font-extrabold leading-[.95] tracking-tight sm:text-6xl">
         {product.name}
       </h1>
 
-      <p className="mt-6 max-w-xl text-base leading-7 text-slate-700">
+      <p className="mt-4 md:mt-6 max-w-xl text-base md:leading-7 text-slate-700">
         {product.description}
       </p>
 
@@ -192,7 +192,7 @@ export default function SingleProduct({ product }) {
 
       {/* Overview */}
       <section id="overview" className="scroll-mt-14">
-        <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-16 sm:px-8 md:grid-cols-2 md:py-13 ">
+        <div className="mx-auto grid max-w-[1360px] gap-5 md:gap-10 px-5 py-6 sm:px-8 md:grid-cols-2 md:py-13 ">
           <Heading title="Reliable power for demanding sites" />
           <div className="space-y-4 text-[15px] leading-7 text-slate-700">
             <p>{product.overview}</p>
@@ -202,7 +202,7 @@ export default function SingleProduct({ product }) {
 
       {/* Specs */}
       <section id="specs" className="scroll-mt-14 bg-[#EDF1F4]">
-        <div className="mx-auto grid max-w-[1360px] gap-12 px-5 py-16  md:px-1 md:py-13 lg:grid-cols-[1.4fr_.6fr] md:gap-5">
+        <div className="mx-auto grid max-w-[1360px] gap-5 px-5 py-6  md:px-1 md:py-13 lg:grid-cols-[1.4fr_.6fr] md:gap-5">
           {/* Specifications */}
           <div className="min-w-0">
             <Heading title="Technical specifications" />
@@ -212,7 +212,7 @@ export default function SingleProduct({ product }) {
 
             {(product.modelSpecifications?.length > 0 ||
               product.specifications?.length > 0) && (
-                <div className="mt-10 overflow-hidden rounded-xl border border-slate-200 bg-white">
+                <div className="mt-5 md:mt-10 overflow-hidden rounded-xl border border-slate-200 bg-white">
 
                   {/* Dynamic Model Specifications Table */}
                   {product.modelSpecifications?.length > 0 ? (
@@ -319,15 +319,15 @@ export default function SingleProduct({ product }) {
 
       {/* Features */}
       <section id="features" className="scroll-mt-14 bg-[#0B2233]">
-        <div className="mx-auto max-w-[1360px] px-5 py-16 sm:px-8 md:px-1 md:py-13">
+        <div className="mx-auto max-w-[1360px] px-5 py-6 sm:px-8 md:px-1 md:py-13">
           <Heading light title="Features" />
-          <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-6 md:mt-12 grid gap-x-10 gap-y-5 md:gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {product.features.map((item) => (
-              <div key={item} className="border-t-2 border-[#F2A81D] pt-5">
+              <div key={item} className="border-t-2 border-[#F2A81D] pt-2 md:pt-5">
                 <h3 className={`text-2xl font-bold text-white`}>
                   {item.title}
                 </h3>
-                <p className="mt-2 text-[15px] leading-7 text-white/70">
+                <p className="mt-1 md:mt-2 text-[15px] md:leading-7 text-white/70">
                   {item.description}
                 </p>
               </div>
@@ -345,19 +345,19 @@ export default function SingleProduct({ product }) {
             intro="From the factory floor to the server room, one generator size covers many jobs."
           />
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-6 md:mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-5">
             {product.applications.map((a, index) => (
               <div
                 key={a.title}
-                className="group rounded-xl border border-slate-200 bg-white p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0878D1] hover:shadow-lg"
+                className="group rounded-xl border border-slate-200 bg-white p-4 md:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-[#0878D1] hover:shadow-lg"
               >
-                <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-lg bg-[#0d2461] text-sm font-bold text-white">
+                <div className="mb-3 md:mb-5 flex h-10 w-10 items-center justify-center rounded-lg bg-[#0d2461] text-sm font-bold text-white">
                   {String(index + 1).padStart(2, "0")}
                 </div>
 
                 <h3 className="text-xl font-bold text-[#0B2233]">{a.title}</h3>
 
-                <p className="mt-2 text-sm leading-6 text-slate-600">
+                <p className="mt-1 md:mt-2 text-sm leading-6 text-slate-600">
                   {a.subtitle}
                 </p>
               </div>
@@ -368,17 +368,17 @@ export default function SingleProduct({ product }) {
 
       {/* Enquiry */}
       <section id="enquiry" className="scroll-mt-14 bg-[#0d2461]">
-        <div className="mx-auto grid max-w-[1360px] gap-10 px-5 py-16 lg:grid-cols-[.8fr_1.2fr] md:gap-10 md:px-1 md:py-13">
+        <div className="mx-auto grid max-w-[1360px] gap-10 px-4 py-6 lg:grid-cols-[.8fr_1.2fr] md:gap-10 md:px-1 md:py-13">
           <div className="text-white">
-            <h2 className={`text-4xl font-bold leading-none sm:text-5xl`}>
+            <h2 className={`text-3xl font-bold leading-none sm:text-5xl`}>
               Tell us your power need.
               <br /> We will send a quote.
             </h2>
-            <p className="mt-5 max-w-md text-[15px] leading-7 text-white/85">
+            <p className="mt-5 max-w-md text-[15px] md:leading-7 text-white/85">
               Share your load and site details. Our team will confirm the right
               configuration, price and delivery time.
             </p>
-            <ul className="mt-8 space-y-3 text-sm font-medium">
+            <ul className="mt-5 md:mt-8 space-y-3 text-sm font-medium">
               {[
                 "Help choosing the right size",
                 "Custom canopy and panel options",
@@ -410,9 +410,9 @@ export default function SingleProduct({ product }) {
               </div>
             ) : (
               <>
-                <div className="grid gap-4 sm:grid-cols-2">
-                  <Field label="Your name" name="name" required />
-                  <Field label="Company" name="company" />
+                <div className="grid gap-3 md:gap-4 sm:grid-cols-2">
+                  <Field label="Your name" name="name" required placeholder="Name" />
+                  <Field label="Company" name="company" placeholder="Company Name" />
                   <Field
                     label="Email"
                     name="email"
