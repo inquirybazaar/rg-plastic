@@ -36,6 +36,8 @@ export async function GET() {
         "/products",
         "/blogs",
         "/sitemap",
+        "/terms-conditions",
+        "/privacy-policy",
     ];
 
     const entries = [

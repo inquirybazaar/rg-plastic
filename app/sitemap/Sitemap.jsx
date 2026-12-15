@@ -11,6 +11,8 @@ import {
   FiArrowUpRight,
 } from "react-icons/fi";
 import { products } from "@/data/data";
+import { MdPrivacyTip } from "react-icons/md";
+import { GiPapers } from "react-icons/gi";
 
 export default function Sitemap() {
   const staticPages = [
@@ -19,6 +21,8 @@ export default function Sitemap() {
     { name: "Products", path: "/products", icon: FiGrid },
     { name: "Contact Us", path: "/contact", icon: FiPhone },
     { name: "Blogs", path: "/blogs", icon: FiFileText },
+    { name: "Privacy Policy", path: "/privacy-policy", icon: MdPrivacyTip  },
+    { name: "Terms and Conditions ", path: "/terms-conditions", icon: GiPapers  },
   ];
 
   return (

@@ -32,7 +32,7 @@ export default function Footer() {
       <div className="pointer-events-none absolute -bottom-48 -left-40 h-[420px] w-[420px] rounded-full bg-[#087e9d]/15 blur-3xl" />
       <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-[#55B8F2]/70 to-transparent" />
 
-      <div className="relative mx-auto max-w-[1400px] px-5 py-12 sm:px-8 sm:py-14 lg:px-12 lg:py-16">
+      <div className="relative mx-auto max-w-[1400px] px-5 py-12 sm:px-8 sm:pt-14 sm:pb-5 ">
         <div className="grid grid-cols-1 gap-x-8 gap-y-11 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.7fr_1.1fr_1fr] lg:gap-x-10">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link
@@ -137,29 +137,48 @@ export default function Footer() {
           </FooterColumn>
         </div>
 
-        <div className="mt-12 border-t border-white/10 pt-6">
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <p className="text-[13px] text-white/45">
-              © {new Date().getFullYear()} RG Plastic. All Rights Reserved.
-            </p>
+        <div className="mt-12 border-t border-white/10 pt-6 lg:mr-30">
 
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-              <a
-                href="#"
-                className="text-[13px] text-white/45 transition-colors hover:text-[#55B8F2]"
-              >
-                Privacy Policy
-              </a>
+  {/* Copyright and Policy Links */}
+  <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+    <p className="text-[13px] text-white/45">
+      © {new Date().getFullYear()} RG Plastic. All Rights Reserved.
+    </p>
 
-              <a
-                href="#"
-                className="text-[13px] text-white/45 transition-colors hover:text-[#55B8F2]"
-              >
-                Terms & Conditions
-              </a>
-            </div>
-          </div>
-        </div>
+    <div className="flex flex-col items-start gap-2 sm:flex-row sm:items-center sm:gap-6">
+      <Link
+        href="/privacy-policy"
+        className="text-[13px] text-white/45 transition-colors hover:text-[#55B8F2]"
+      >
+        Privacy Policy
+      </Link>
+
+      <Link
+        href="/terms-conditions"
+        className="text-[13px] text-white/45 transition-colors hover:text-[#55B8F2]"
+      >
+        Terms & Conditions
+      </Link>
+    </div>
+  </div>
+
+  
+
+</div>
+{/* Website Designed By */}
+  <div className="mt-5 text-left sm:text-center">
+    <p className="text-[13px] leading-6 text-white/45">
+      Website Designed By Inquiry Bazaar Pvt. Ltd.{" "}
+      <a
+        href="https://inquirybazaar.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="font-medium text-[#55B8F2] transition-colors hover:text-white hover:underline"
+      >
+        B2B Marketplace
+      </a>
+    </p>
+  </div>
       </div>
     </footer>
   );
