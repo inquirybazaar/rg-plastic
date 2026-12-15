@@ -9,7 +9,7 @@ export default function ContactPage() {
       {/* =====================================================
           HERO
       ====================================================== */}
-      <section className="relative min-h-[520px] overflow-hidden">
+      <section className="relative min-h-[320px] md:min-h-[520px] overflow-hidden">
         {/* Background */}
         <div
           className="absolute inset-0 bg-cover bg-center"
@@ -31,13 +31,13 @@ export default function ContactPage() {
               Get In Touch
             </div>
 
-            <h1 className="text-5xl font-semibold leading-[1.05] tracking-tight text-white sm:text-6xl ">
+            <h1 className="text-4xl font-semibold leading-[1.05] tracking-tight text-white sm:text-6xl ">
               Let's Build
               <br />
               <span className="text-[#fff]">Something Better.</span>
             </h1>
 
-            <p className="mx-auto mt-7 max-w-2xl text-sm leading-7 text-white/75 sm:text-base">
+            <p className="mx-auto mt-4 md:mt-7 max-w-2xl text-sm md:leading-7 text-white/75 sm:text-base">
               Have a machinery requirement, product enquiry or technical
               question? Our team is ready to understand your needs and help you
               find the right plastic processing solution.
@@ -60,7 +60,7 @@ export default function ContactPage() {
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           {" "}
           {/* ===================================================== TOP HEADING ===================================================== */}{" "}
-          <div className="mb-14 max-w-3xl sm:mb-16">
+          <div className="mb-7 md:mb-14 max-w-3xl sm:mb-16">
             {" "}
             <div className="mb-5 flex items-center gap-3">
               {" "}
@@ -70,12 +70,12 @@ export default function ContactPage() {
                 Get In Touch{" "}
               </span>{" "}
             </div>{" "}
-            <h2 className="text-[42px] font-semibold leading-[1.03] tracking-[-0.035em] text-[#111] sm:text-5xl lg:text-[60px]">
+            <h2 className="text-4xl font-semibold leading-[1.03] tracking-[-0.035em] text-[#111] sm:text-5xl lg:text-[60px]">
               {" "}
               Let&apos;s build the <br />{" "}
               <span className="text-[#0d2461]">right solution.</span>{" "}
             </h2>{" "}
-            <p className="mt-6 max-w-2xl text-[15px] leading-7 text-gray-600 sm:text-base">
+            <p className="mt-3 md:mt-6 max-w-2xl text-[15px] md:leading-7 text-gray-600 sm:text-base">
               {" "}
               Have a machinery requirement or looking for the right plastic
               processing solution? Share your requirements with us and our team
@@ -86,7 +86,7 @@ export default function ContactPage() {
           <div className="grid overflow-hidden rounded-[32px] border border-gray-200 bg-white shadow-[0_25px_80px_rgba(0,0,0,0.08)] lg:grid-cols-[0.8fr_1.2fr]">
             {" "}
             {/* ================================================= LEFT CONTACT PANEL ================================================= */}{" "}
-            <div className="relative overflow-hidden bg-[#0d2461] p-7 text-white sm:p-10 lg:p-12">
+            <div className="relative overflow-hidden bg-[#0d2461] p-4 text-white sm:p-10 lg:p-12">
               {" "}
               {/* Decorative grid */}{" "}
               <div
@@ -108,22 +108,22 @@ export default function ContactPage() {
                   {" "}
                   Talk To Our Team{" "}
                 </span>{" "}
-                <h3 className="mt-5 max-w-sm text-3xl font-semibold leading-tight sm:text-4xl">
+                <h3 className="mt-3 md:mt-5 max-w-sm text-3xl font-semibold leading-tight sm:text-4xl">
                   {" "}
                   Have a project <br /> in mind?{" "}
                 </h3>{" "}
-                <p className="mt-5 max-w-sm text-sm leading-6 text-white/70">
+                <p className="mt-3 md:mt-5 max-w-sm text-sm md:leading-6 text-white/70">
                   {" "}
                   From individual machines to complete plastic processing
                   requirements, we can help you find a practical solution.{" "}
                 </p>{" "}
                 {/* Contact Items */}{" "}
-                <div className="mt-10 space-y-5">
+                <div className="mt-5 md:mt-10 space-y-3 md:space-y-5">
                   {" "}
                   {/* Email */}{" "}
                   <a
                     href="mailto:info@dharamenggwork.com"
-                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 transition hover:bg-white/10"
+                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-3 md:p-4 transition hover:bg-white/10"
                   >
                     {" "}
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10">
@@ -145,7 +145,7 @@ export default function ContactPage() {
                   {/* Phone */}{" "}
                   <a
                     href="tel:+919999946284"
-                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 transition hover:bg-white/10"
+                    className="group flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06]  p-3 md:p-4 transition hover:bg-white/10"
                   >
                     {" "}
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10">
@@ -165,7 +165,7 @@ export default function ContactPage() {
                     </span>{" "}
                   </a>{" "}
                   {/* Location */}{" "}
-                  <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4">
+                  <div className="flex items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06]  p-3 md:p-4">
                     {" "}
                     <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/10">
                       {" "}
@@ -215,10 +215,10 @@ export default function ContactPage() {
               </div>{" "}
             </div>{" "}
             {/* ================================================= RIGHT FORM ================================================= */}{" "}
-            <div className="p-7 sm:p-10 lg:p-12">
+            <div className="p-5 sm:p-10 lg:p-12">
               {" "}
               {/* Form Heading */}{" "}
-              <div className="mb-9 flex items-start justify-between gap-3">
+              <div className="mb-4 md:mb-9 flex items-start justify-between gap-3">
                 {" "}
                 <div>
                   {" "}
@@ -226,7 +226,7 @@ export default function ContactPage() {
                     {" "}
                     Enquiry Form{" "}
                   </span>{" "}
-                  <h3 className="mt-2 text-2xl font-semibold tracking-tight text-[#111] sm:text-3xl">
+                  <h3 className="mt-2 text-3xl font-semibold tracking-tight text-[#111] sm:text-3xl">
                     {" "}
                     Tell us what you need{" "}
                   </h3>{" "}
@@ -242,10 +242,10 @@ export default function ContactPage() {
                   01{" "}
                 </div>{" "}
               </div>{" "}
-              <form className="space-y-7">
+              <form className="space-y-4 md:space-y-7">
                 {" "}
                 {/* ================================================= NAME + PHONE ================================================= */}{" "}
-                <div className="grid gap-7 sm:grid-cols-2">
+                <div className="grid gap-4 md:gap-7 sm:grid-cols-2">
                   {" "}
                   <div className="group">
                     {" "}
@@ -256,7 +256,7 @@ export default function ContactPage() {
                     <input
                       type="text"
                       placeholder="Your name"
-                      className="h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
+                      className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
                   </div>{" "}
                   <div className="group">
@@ -268,12 +268,12 @@ export default function ContactPage() {
                     <input
                       type="tel"
                       placeholder="+91 9876543210"
-                      className="h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
+                      className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
                   </div>{" "}
                 </div>{" "}
                 {/* ================================================= EMAIL + PRODUCT ================================================= */}{" "}
-                <div className="grid gap-7 sm:grid-cols-2">
+                <div className="grid gap-4  md:gap-7 sm:grid-cols-2">
                   {" "}
                   <div>
                     {" "}
@@ -284,7 +284,7 @@ export default function ContactPage() {
                     <input
                       type="email"
                       placeholder="you@example.com"
-                      className="h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
+                      className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-900 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     />{" "}
                   </div>{" "}
                   <div>
@@ -295,7 +295,7 @@ export default function ContactPage() {
                     </label>{" "}
                     <select
                       defaultValue=""
-                      className="h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-500 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
+                      className="h-9 md:h-10 w-full rounded-xl border border-gray-200 bg-gray-50/60 px-4 text-sm text-gray-500 outline-none transition focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                     >
                       {" "}
                       <option value="" disabled>
@@ -318,7 +318,7 @@ export default function ContactPage() {
                     Your Requirement *{" "}
                   </label>{" "}
                   <textarea
-                    rows={5}
+                    rows={4}
                     placeholder="Tell us about your machinery requirement..."
                     className="w-full resize-none rounded-xl border border-gray-200 bg-gray-50/60 px-4 py-3.5 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-[#1261A0] focus:bg-white focus:ring-4 focus:ring-[#1261A0]/5"
                   />{" "}
@@ -370,7 +370,7 @@ export default function ContactPage() {
       ====================================================== */}
       <section className="border-y border-gray-200 bg-[#f7faff] py-6 sm:py-13">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-          <div className="mb-12 max-w-xl">
+          <div className="mb-5 md:mb-12 max-w-xl">
             <span className="text-xs font-semibold uppercase tracking-[0.2em] text-[#1261A0]">
               Find Us
             </span>
@@ -380,16 +380,16 @@ export default function ContactPage() {
             </h2>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-3">
+          <div className="grid gap-3 md:gap-5 md:grid-cols-3">
             {/* ADDRESS */}
-            <div className="rounded-2xl bg-white p-6 shadow-sm">
+            <div className="rounded-2xl bg-white p-4 md:p-6 shadow-sm">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#eaf4fb]">
                 <MapPin size={19} className="text-[#0d2461]" />
               </div>
 
-              <h3 className="mt-5 font-semibold">Our Address</h3>
+              <h3 className="mt-3 md:mt-5 font-semibold">Our Address</h3>
 
-              <p className="mt-2 text-sm leading-6 text-gray-500">
+              <p className="mt-2 text-sm md:leading-6 text-gray-500">
                 Dharam Engg Work
                 <br />
                 Plot No 19, Pocket G, DSIIDC Sector-5,
@@ -399,12 +399,12 @@ export default function ContactPage() {
             </div>
 
             {/* PHONE */}
-            <div className="rounded-2xl bg-white p-6 shadow-sm">
+            <div className="rounded-2xl bg-white p-4 md:p-6 shadow-sm">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#eaf4fb]">
                 <Phone size={19} className="text-[#0d2461]" />
               </div>
 
-              <h3 className="mt-5 font-semibold">Phone & Enquiries</h3>
+              <h3 className="mt-3 md:mt-5 font-semibold">Phone & Enquiries</h3>
 
               <p className="mt-2 text-sm leading-6 text-gray-500">
                 <a href="tel:+919999946284">+91 99999 46284</a>
@@ -416,12 +416,12 @@ export default function ContactPage() {
             </div>
 
             {/* HOURS */}
-            <div className="rounded-2xl bg-white p-6 shadow-sm">
+            <div className="rounded-2xl bg-white p-4 md:p-6 shadow-sm">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#eaf4fb]">
                 <Clock3 size={19} className="text-[#0d2461]" />
               </div>
 
-              <h3 className="mt-5 font-semibold">Working Hours</h3>
+              <h3 className="mt-3 md:mt-5 font-semibold">Working Hours</h3>
 
               <p className="mt-2 text-sm leading-6 text-gray-500">
                 Monday – Saturday
