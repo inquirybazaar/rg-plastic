@@ -8,6 +8,8 @@ import {
   FiHeadphones,
   FiArrowRight,
 } from "react-icons/fi";
+import PopupForm from "../PopupForm";
+import { useState } from "react";
 
 const reasons = [
   {
@@ -45,6 +47,13 @@ const reasons = [
 ];
 
 export default function Whychoose() {
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+     const openQuotePopup = () => {
+    setIsPopupOpen(true);
+    closeMobileMenu();
+  };
+
   const leftReasons = reasons.filter(
     (item) => item.position === "left"
   );
@@ -54,6 +63,7 @@ export default function Whychoose() {
   );
 
   return (
+    <>
     <section
       id="why-choose-us"
       className="relative overflow-hidden bg-[#fff] py-6 sm:py-13"
@@ -267,8 +277,8 @@ export default function Whychoose() {
         ====================================================== */}
         <div className="mt-12 flex flex-col items-center justify-center gap-4 sm:mt-14 sm:flex-row">
 
-          <a
-            href="#contact-quote-section"
+          <button
+           onClick={openQuotePopup}
             className="group inline-flex h-12 items-center gap-3 rounded-lg bg-[#093372] px-6 text-[12px] font-bold uppercase tracking-[0.04em] text-white shadow-[0_8px_22px_rgba(0,143,130,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#bb8e2e] hover:shadow-[0_12px_28px_rgba(0,143,130,0.24)]"
           >
             Get a Free Quote
@@ -276,7 +286,7 @@ export default function Whychoose() {
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10">
               <FiArrowRight className="text-[14px] transition-transform duration-300 group-hover:translate-x-1" />
             </span>
-          </a>
+          </button>
 
           <span className="text-[10px] font-semibold uppercase tracking-[0.1em] text-[#093372]">
             Precision • Efficiency • Reliability
@@ -284,5 +294,10 @@ export default function Whychoose() {
         </div>
       </div>
     </section>
+    <PopupForm
+          isOpen={isPopupOpen}
+          onClose={() => setIsPopupOpen(false)}
+        />
+    </>
   );
 }

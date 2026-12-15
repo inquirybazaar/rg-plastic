@@ -8,6 +8,7 @@ import { Autoplay, EffectFade } from "swiper/modules";
 
 import "swiper/css";
 import "swiper/css/effect-fade";
+import PopupForm from "../PopupForm";
 
 const heroSlides = [
   {
@@ -32,11 +33,20 @@ const heroSlides = [
 
 export default function Hero() {
   const [activeSlideIndex, setActiveSlideIndex] = useState(0);
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
+
   const swiperRef = useRef(null);
 
   const HeadingTag = activeSlideIndex === 0 ? "h1" : "h2";
 
+
+   const openQuotePopup = () => {
+    setIsPopupOpen(true);
+    closeMobileMenu();
+  };
+
   return (
+    <>
     <section
       className="
         relative isolate w-full mt-25 md:mt-9 overflow-hidden
@@ -207,7 +217,7 @@ export default function Hero() {
             >
               {/* EXPLORE MACHINES */}
               <a
-                href="#products"
+                href="/products"
                 className="
                   group inline-flex
                   min-h-[46px] w-full
@@ -236,8 +246,8 @@ export default function Hero() {
               </a>
 
               {/* REQUEST A QUOTE */}
-              <a
-                href="#contact-quote-section"
+              <button
+                onClick={openQuotePopup}
                 className="
                   group inline-flex
                   min-h-[46px] w-full
@@ -257,7 +267,7 @@ export default function Hero() {
                 <FiFileText className="shrink-0 text-base" />
 
                 Request a Quote
-              </a>
+              </button>
             </div>
 
             {/* MOBILE SLIDE INDICATORS */}
@@ -313,6 +323,14 @@ export default function Hero() {
           to-transparent
         "
       />
+
+
+      
     </section>
+    <PopupForm
+          isOpen={isPopupOpen}
+          onClose={() => setIsPopupOpen(false)}
+        />
+    </>
   );
 }

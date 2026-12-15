@@ -103,7 +103,7 @@ export default function Testimonials() {
 
             {/* CTA */}
             <a
-              href="#contact-quote-section"
+              href="/contact"
               className="group mt-4 md:mt-7 inline-flex h-11 items-center gap-2 rounded-lg bg-[#0d2461] px-5 text-[12px] font-bold text-white shadow-[0_8px_20px_rgba(0,143,130,0.16)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2a4b7d]"
             >
               Discuss Your Requirement

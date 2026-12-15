@@ -54,7 +54,7 @@ export default function Footer() {
               for modern industrial production.
             </p>
             <Link
-              href="/contact"
+             href="tel:+919999946284"
               className="group text-[13px] mt-6 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-4 py-2.5 text-[11px] font-semibold text-white transition-all duration-300 hover:border-[#55B8F2]/60 hover:bg-[#55B8F2]/10"
             >
               Talk to our team

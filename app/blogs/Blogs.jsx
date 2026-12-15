@@ -11,6 +11,7 @@ import {
   Factory,
   Search,
 } from "lucide-react";
+import PopupForm from "@/compoents/PopupForm";
 
 function toBlogCard(blog) {
   const contentText = (blog.content || "")
@@ -129,10 +130,16 @@ function BlogCard({ blog, index }) {
 
 export default function Blogs() {
   const [blogs, setBlogs] = useState([]);
+    const [isPopupOpen, setIsPopupOpen] = useState(false);
+
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
   const [activeCategory, setActiveCategory] = useState("All Articles");
   const [searchQuery, setSearchQuery] = useState("");
+   const openQuotePopup = () => {
+    setIsPopupOpen(true);
+    closeMobileMenu();
+  };
 
   useEffect(() => {
     let isMounted = true;
@@ -303,16 +310,20 @@ export default function Blogs() {
               </p>
             </div>
 
-            <Link
-              href="/contact"
+            <button
+             onClick={openQuotePopup}
               className="inline-flex w-fit items-center justify-center gap-3 rounded-md bg-white px-6 py-4 text-[10px] font-extrabold uppercase tracking-wider text-blue-800 transition hover:bg-[#C79639] hover:text-white"
             >
               Request a Consultation
               <ArrowUpRight size={16} />
-            </Link>
+            </button>
           </div>
         </div>
       </section>
+      <PopupForm 
+          isOpen={isPopupOpen}
+          onClose={() => setIsPopupOpen(false)}
+        />
     </main>
   );
 }

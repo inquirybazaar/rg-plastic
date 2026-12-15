@@ -389,13 +389,13 @@ export default function ContactPage() {
 
               <h3 className="mt-3 md:mt-5 font-semibold">Our Address</h3>
 
-              <p className="mt-2 text-sm md:leading-6 text-gray-500">
+              <a href="https://www.google.com/maps?cid=5419905362238541195&g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAMYASAF" className="mt-2 text-sm md:leading-6 text-gray-500">
                 Dharam Engg Work
                 <br />
                 Plot No 19, Pocket G, DSIIDC Sector-5,
                 <br />
                 Bawana Industrial Area, North West Delhi
-              </p>
+              </a>
             </div>
 
             {/* PHONE */}
