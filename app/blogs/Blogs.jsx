@@ -88,7 +88,7 @@ function BlogCard({ blog, index }) {
         </span>
       </Link>
 
-      <div className="flex flex-1 flex-col p-5 sm:p-6">
+      <div className="flex flex-1 flex-col p-4 sm:p-6">
         <div className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-[10px] font-medium text-slate-500">
           <span className="flex items-center gap-1.5">
             <CalendarDays size={13} className="text-[#0d2461]" />
@@ -110,7 +110,7 @@ function BlogCard({ blog, index }) {
           {blog.excerpt}
         </p>
 
-        <div className="mt-5 border-t border-slate-100 pt-4">
+        <div className="mt-1 md:mt-5 border-t border-slate-100 pt-2 md:pt-4">
           <Link
             href={`/blogs/${blog.slug}`}
             className="inline-flex items-center gap-2 text-[11px] font-extrabold uppercase tracking-[0.12em] text-[#0d2461] transition-colors hover:text-[#0d2461]/80"
@@ -190,9 +190,9 @@ export default function Blogs() {
   }, [activeCategory, blogs, searchQuery]);
 
   return (
-    <main className="min-h-screen overflow-hidden mt-10 bg-[#f4f7f7] text-[#10252e]">
+    <main className="min-h-screen overflow-hidden mt-20 md:mt-10 bg-[#f4f7f7] text-[#10252e]">
       {/* Blog collection */}
-      <section id="all-blogs" className="scroll-mt-8 py-14 sm:py-20 lg:py-24">
+      <section id="all-blogs" className="scroll-mt-8 pt-14 pb-6 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-8">
           <div className="mb-10 grid gap-7 lg:grid-cols-[1fr_0.65fr] lg:items-end">
             <div>
@@ -204,7 +204,7 @@ export default function Blogs() {
                 <span className="text-[#0d2461]">Better Production.</span>
               </h2>
 
-              <p className="mt-4 max-w-xl text-sm leading-7 text-slate-600">
+              <p className="mt-4 max-w-xl text-sm md:leading-7 text-slate-600">
                 Stay informed with practical resources designed to help
                 manufacturers make smarter equipment and production decisions.
               </p>
@@ -212,7 +212,7 @@ export default function Blogs() {
           </div>
 
           {/* Result count */}
-          <div className="mb-6 flex items-center justify-between gap-4">
+          <div className="mb-6 flex items-center justify-between gap-3 md:gap-4">
             <p className="text-xs text-slate-600">
               Showing{" "}
               <span className="font-extrabold text-[#10252e]">
@@ -221,7 +221,7 @@ export default function Blogs() {
               {filteredBlogs.length === 1 ? "article" : "articles"}
             </p>
 
-            <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-slate-400">
+            <span className="hidden md:block text-[9px] font-bold uppercase tracking-[0.18em] text-slate-400">
               Industry / Knowledge / Solutions
             </span>
           </div>
@@ -267,7 +267,7 @@ export default function Blogs() {
           )}
 
           {/* Pagination placeholder */}
-          <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-7 sm:flex-row">
+          <div className="mt-6 md:mt-12 flex flex-col items-center justify-between gap-4 border-t border-slate-200 pt-7 sm:flex-row">
             <p className="text-xs text-slate-500">
               Explore our latest industrial insights and resources.
             </p>
@@ -280,13 +280,13 @@ export default function Blogs() {
       </section>
 
       {/* Industrial CTA */}
-      <section className="px-5 pb-14 sm:px-8 sm:pb-20 lg:px-8">
+      <section className="px-5 pb-6 sm:px-8 sm:pb-20 lg:px-8">
         <div className="relative mx-auto max-w-[1320px] overflow-hidden rounded-xl bg-[#0d2461]">
           <div className="absolute -right-16 -top-32 h-80 w-80 rounded-full border border-white/10" />
           <div className="absolute -right-4 -top-20 h-64 w-64 rounded-full border border-white/10" />
           <div className="absolute -bottom-32 left-1/4 h-72 w-72 rounded-full bg-cyan-400/10 blur-3xl" />
 
-          <div className="relative grid gap-8 px-6 py-12 sm:px-10 sm:py-14 lg:grid-cols-[1fr_auto] lg:items-center lg:px-14">
+          <div className="relative grid gap-8 px-6 py-6 sm:px-10 sm:py-14 lg:grid-cols-[1fr_auto] lg:items-center lg:px-14">
             <div>
               <div className="mb-4 flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.2em] text-blue-100">
                 <CheckCircle2 size={15} />
@@ -297,7 +297,7 @@ export default function Blogs() {
                 Ready to Upgrade Your Production?
               </h2>
 
-              <p className="mt-4 max-w-2xl text-sm leading-7 text-blue-100">
+              <p className="mt-4 max-w-2xl text-sm md:leading-7 text-blue-100">
                 Talk to our team about your processing requirements and discover
                 machinery solutions designed around your business.
               </p>
