@@ -8,8 +8,8 @@ export default function MachineryCTA() {
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   return (
-    <section className="px-4 py-2 sm:px-2">
-      <div className="relative mx-auto max-w-[1400px] overflow-hidden rounded-lg bg-[#0d2461] px-6 py-16 sm:px-10 sm:py-20 lg:px-20">
+    <section className="px-0 py-2 sm:px-0">
+      <div className="relative mx-auto  overflow-hidden  bg-[#0d2461] px-6 py-16 sm:px-10 sm:py-20 lg:px-20">
 
         {/* =====================================================
             DECORATIVE CIRCLES

@@ -57,7 +57,7 @@ export default function FAQSection() {
         {/* =====================================================
             MAIN GRID
         ====================================================== */}
-        <div className="grid gap-7 lg:grid-cols-[1fr_1fr]">
+      <div className="flex flex-col-reverse gap-4 md:gap-7 lg:grid lg:grid-cols-[1fr_1fr]">
 
           {/* =================================================
               FAQ ACCORDION
@@ -82,7 +82,7 @@ export default function FAQSection() {
                     onClick={() =>
                       setOpenIndex(isOpen ? -1 : index)
                     }
-                    className="flex w-full items-center justify-between gap-5 px-5 py-5 text-left sm:px-6"
+                    className="flex w-full items-center justify-between gap-5 p-3 md:py-6 text-left sm:px-6"
                   >
 
                     <span className="flex items-center gap-3">
@@ -128,7 +128,7 @@ export default function FAQSection() {
 
                     <div className="min-h-0 overflow-hidden">
 
-                      <div className="border-t border-[#1261A0]/10 px-5 pb-5 pt-4 pl-[60px] sm:px-6 sm:pl-[68px]">
+                      <div className="border-t border-[#1261A0]/10 px-5 pb-5 pt-4  sm:px-6 sm:pl-[68px]">
 
                         <p className="max-w-xl text-sm leading-6 text-gray-500">
                           {faq.answer}
@@ -150,7 +150,7 @@ export default function FAQSection() {
           {/* =================================================
               RIGHT INFORMATION CARD
           ================================================= */}
-          <div className="relative overflow-hidden rounded-[24px] bg-[#F4F8FB] p-5 sm:p-6">
+          <div className="relative overflow-hidden rounded-[24px] bg-[#F4F8FB] p-4 sm:p-6">
 
             {/* Heading */}
             <div className="px-1">
@@ -170,13 +170,13 @@ export default function FAQSection() {
 
               </div>
 
-              <h2 className="mt-4 max-w-xl text-3xl font-semibold leading-[1.08] tracking-tight text-[#111C24] sm:text-4xl">
+              <h2 className="mt-4 max-w-xl text-2xl font-semibold leading-[1.08] tracking-tight text-[#111C24] sm:text-4xl">
                 Answers to Your Most
                 <br className="hidden sm:block" />
                 Common Machinery Questions
               </h2>
 
-              <p className="mt-4 max-w-lg text-sm leading-6 text-gray-500">
+              <p className="mt-2 md:mt-4 max-w-lg text-sm leading-6 text-gray-500">
                 Find answers to common questions about our plastic processing
                 machinery, applications, selection and customer support.
               </p>

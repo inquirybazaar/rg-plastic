@@ -70,7 +70,7 @@ export default function Cta() {
                   </div>
 
                   {/* Heading */}
-                  <h2 className="mt-7 max-w-md text-[34px] font-extrabold leading-[1.08] tracking-[-0.035em] sm:text-[38px] ">
+                  <h2 className="mt-4 md:mt-7 max-w-md text-3xl font-extrabold leading-[1.08] tracking-[-0.035em] sm:text-[38px] ">
                     Looking for the Right Plastic Processing 
                     <span className="block text-[#fff]">
                      or Recycling Machinery?
@@ -78,18 +78,18 @@ export default function Cta() {
                   </h2>
 
                   {/* Description */}
-                  <p className="mt-5 max-w-lg text-[14px]  text-white/75 sm:text-[13px] ">
+                  <p className="mt-3 md:mt-5 max-w-lg text-[13px]  text-white/75 sm:text-[13px] ">
 Tell us about your production requirements. Dharam Engg. Works offers reliable machinery for plastics processing and recycling, including equipment for granulate production, extrusion lines for HDPE, PVC, and LDPE pipes, and recycling systems. Benefit from durable, efficient, and robustly engineered technical solutions tailored to the needs of your business.
                   </p>
 
                   {/* =================================================
                       CONTACT OPTIONS
                   ================================================== */}
-                  <div className="mt-8 space-y-3">
+                  <div className="mt-4 md:mt-8 space-y-3">
                     {/* Phone */}
                     <a
                       href="tel:+919999946284"
-                      className="group flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.08] p-3.5 transition-all duration-300 hover:bg-white/[0.13]"
+                      className="group flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.08] p-2  md:p-3.5 transition-all duration-300 hover:bg-white/[0.13]"
                     >
                       <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-white/10">
                         <FiPhoneCall className="text-[17px] text-[#c9f1e8] transition-transform duration-300 group-hover:rotate-12" />
@@ -160,17 +160,17 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
 ================================================== */}
             <div className="p-6 sm:p-8 lg:col-span-7 ">
               {/* Form heading */}
-              <div className="mb-7">
+              <div className="mb-3 md:mb-7">
                 <div className="flex items-center gap-2 text-[10px] font-bold uppercase tracking-[0.16em] text-[#093372]">
                   <span className="h-px w-6 bg-[#093372]" />
                   Factory Direct Enquiry
                 </div>
 
-                <h3 className="mt-3 text-[27px] font-extrabold tracking-[-0.025em] text-[#182522] sm:text-[32px]">
+                <h3 className="mt-0 md:mt-3 text-[27px] font-extrabold tracking-[-0.025em] text-[#182522] sm:text-[32px]">
                   Request a Quote
                 </h3>
 
-                <p className="mt-2 max-w-xl text-[13px] leading-6 text-[#7a8582]">
+                <p className="mt-0 md:mt-2 max-w-xl text-[13px] md:leading-6 text-[#7a8582]">
                   Tell us what you need and our team will get back to you
                   shortly.
                 </p>
@@ -179,11 +179,11 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
               {/* =================================================
       FORM
   ================================================== */}
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form onSubmit={handleSubmit} className="space-y-2 md:space-y-5">
                 {/* Name + Email */}
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-2 md:gap-5 sm:grid-cols-2">
                   <div>
-                    <label className="mb-1.5 block text-[11px] font-bold text-[#34403d]">
+                    <label className="mb-1 md:mb-1.5 block text-[11px] font-bold text-[#34403d]">
                       Name <span className="text-[#0d2461]">*</span>
                     </label>
 
@@ -192,12 +192,12 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                       name="name"
                       placeholder="Your name"
                       required
-                      className="h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
+                      className="h-10 md:h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
                     />
                   </div>
 
                   <div>
-                    <label className="mb-1.5 block text-[11px] font-bold text-[#34403d]">
+                    <label className="mb-1 md:mb-1.5 block text-[11px] font-bold text-[#34403d]">
                       Email <span className="text-[#0d2461]">*</span>
                     </label>
 
@@ -206,15 +206,15 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                       name="email"
                       placeholder="name@company.com"
                       required
-                      className="h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
+                      className="h-10 md:h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
                     />
                   </div>
                 </div>
 
                 {/* Phone + Product */}
-                <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-2 md:gap-5 sm:grid-cols-2">
                   <div>
-                    <label className="mb-1.5 block text-[11px] font-bold text-[#34403d]">
+                    <label className="mb-1 md:mb-1.5 block text-[11px] font-bold text-[#34403d]">
                       Phone <span className="text-[#0d2461]">*</span>
                     </label>
 
@@ -223,12 +223,12 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                       name="phone"
                       placeholder="+91 98765 43210"
                       required
-                      className="h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
+                      className="h-10 md:h-12 w-full rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#0d2461]/[0.07]"
                     />
                   </div>
 
                   <div>
-                    <label className="mb-1.5 block text-[11px] font-bold text-[#34403d]">
+                    <label className="mb-1 md:mb-1.5 block text-[11px] font-bold text-[#34403d]">
                       Product <span className="text-[#0d2461]">*</span>
                     </label>
 
@@ -236,7 +236,7 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                       name="product"
                       required
                       defaultValue=""
-                      className="h-12 w-full cursor-pointer rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#008f82]/[0.07]"
+                      className="h-10 md:h-12 w-full cursor-pointer rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 text-[13px] text-[#25312f] outline-none transition-all duration-300 focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#008f82]/[0.07]"
                     >
                       <option value="" disabled>
                         Select Product
@@ -265,13 +265,13 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
 
                 {/* Message */}
                 <div>
-                  <label className="mb-1.5 block text-[11px] font-bold text-[#34403d]">
+                  <label className="mb-1 md:mb-1.5 block text-[11px] font-bold text-[#34403d]">
                     Message
                   </label>
 
                   <textarea
                     name="message"
-                    rows={5}
+                    rows={3}
                     placeholder="Tell us about your requirements..."
                     className="w-full resize-none rounded-xl border border-[#dde5e2] bg-[#f8faf9] px-4 py-3 text-[13px] text-[#25312f] outline-none transition-all duration-300 placeholder:text-[#a1aaa7] focus:border-[#0d2461]/40 focus:bg-white focus:ring-4 focus:ring-[#008f82]/[0.07]"
                   />
@@ -281,7 +281,7 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                 <div className="flex flex-col gap-3 pt-1 sm:flex-row">
                   <button
                     type="submit"
-                    className="group flex h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#093372] px-5 text-[13px] font-bold text-white shadow-[0_7px_18px_rgba(0,143,130,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#bb8e2e] hover:shadow-[0_10px_24px_rgba(0,143,130,0.23)] sm:w-auto"
+                    className="group flex h-10 md:h-12 w-full items-center justify-center gap-2 rounded-lg bg-[#093372] px-5 text-[13px] font-bold text-white shadow-[0_7px_18px_rgba(0,143,130,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#bb8e2e] hover:shadow-[0_10px_24px_rgba(0,143,130,0.23)] sm:w-auto"
                   >
                     <FiSend className="text-[16px] transition-transform duration-300 group-hover:translate-x-0.5" />
 
@@ -294,7 +294,7 @@ Tell us about your production requirements. Dharam Engg. Works offers reliable m
                     href="https://wa.me/919999946284"
                     target="_blank"
                     rel="noreferrer"
-                    className="flex h-12 w-full items-center justify-center gap-2 rounded-lg border border-[#25D366]/20 bg-[#093372]/[0.07] px-5 text-[13px] font-bold text-[#093372] transition-all duration-300 hover:bg-[#25D366]/[0.12] sm:w-auto"
+                    className="flex h-10 md:h-12 w-full items-center justify-center gap-2 rounded-lg border border-[#25D366]/20 bg-[#093372]/[0.07] px-5 text-[13px] font-bold text-[#093372] transition-all duration-300 hover:bg-[#25D366]/[0.12] sm:w-auto"
                   >
                     <FaWhatsapp size={23} />
                     WhatsApp Chat

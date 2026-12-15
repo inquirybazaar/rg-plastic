@@ -94,7 +94,7 @@ export default function Testimonials() {
             </div>
 
             {/* Heading */}
-            <h2 className="max-w-[620px] text-[36px] font-extrabold leading-[1.06] tracking-[-0.04em] text-[#162321] sm:text-[46px] ">
+            <h2 className="max-w-[620px] text-3xl font-extrabold leading-[1.06] tracking-[-0.04em] text-[#162321] sm:text-[46px] ">
               Trusted by Manufacturers for{" "}
               <span className="text-[#0d2461]">
                 Reliable Performance
@@ -104,7 +104,7 @@ export default function Testimonials() {
             {/* CTA */}
             <a
               href="#contact-quote-section"
-              className="group mt-7 inline-flex h-11 items-center gap-2 rounded-lg bg-[#0d2461] px-5 text-[12px] font-bold text-white shadow-[0_8px_20px_rgba(0,143,130,0.16)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2a4b7d]"
+              className="group mt-4 md:mt-7 inline-flex h-11 items-center gap-2 rounded-lg bg-[#0d2461] px-5 text-[12px] font-bold text-white shadow-[0_8px_20px_rgba(0,143,130,0.16)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#2a4b7d]"
             >
               Discuss Your Requirement
 
@@ -129,12 +129,12 @@ export default function Testimonials() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent" />
 
                 {/* Bottom image label */}
-                <div className="absolute bottom-4 left-4 right-4 rounded-xl border border-white/10 bg-[#101d1b]/80 p-4 text-white backdrop-blur-md sm:bottom-5 sm:left-5 sm:right-5">
+                <div className="absolute bottom-4 left-4 right-4 rounded-xl border border-white/10 bg-[#101d1b]/80 p-3 md:p-4 text-white backdrop-blur-md sm:bottom-5 sm:left-5 sm:right-5">
                   <div className="text-[9px] font-bold uppercase tracking-[0.12em] text-white/50">
                     Customer Experience
                   </div>
 
-                  <div className="mt-1 text-[14px] font-bold sm:text-[16px]">
+                  <div className="mt-1 leading-4 md:leading-6 text-[14px] font-bold sm:text-[16px]">
                     Precision machines. Consistent production.
                   </div>
                 </div>
@@ -156,7 +156,7 @@ export default function Testimonials() {
                 </div>
 
                 <div className="text-[42px] font-extrabold leading-none tracking-[-0.04em] text-[#162321] sm:text-[48px]">
-                  5.0
+                  4.8
                 </div>
 
                 <div className="mt-1 text-[10px] font-semibold text-[#7b8582]">
@@ -197,14 +197,14 @@ export default function Testimonials() {
 
               <blockquote
                 aria-live="polite"
-                className="relative max-w-[610px] text-[20px] font-medium tracking-[-0.015em] text-[#27332f] sm:text-[24px] "
+                className="relative max-w-[610px] text-[18px] font-medium tracking-[-0.015em] text-[#27332f] sm:text-[24px] "
               >
                 “{testimonial.quote}”
               </blockquote>
             </div>
 
             {/* Divider */}
-            <div className="my-8 h-px w-full max-w-[600px] bg-[#e5ebe8]" />
+            <div className="my-4 md:my-8 h-px w-full max-w-[600px] bg-[#e5ebe8]" />
 
             {/* Customer */}
             <div className="flex items-center gap-4">
@@ -242,7 +242,7 @@ export default function Testimonials() {
             </div>
 
             {/* Trust points */}
-            <div className="mt-9 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <div className="mt-5 md:mt-9 grid grid-cols-1 gap-1 md:gap-3 sm:grid-cols-3">
 
               <TrustItem text="Precision Engineering" />
               <TrustItem text="Reliable Performance" />
@@ -251,7 +251,7 @@ export default function Testimonials() {
             </div>
 
             {/* Bottom CTA */}
-            <div className="mt-9 flex flex-col gap-4 border-t border-[#e7ecea] pt-6 sm:flex-row sm:items-center sm:justify-between">
+            <div className="mt-5 md:mt-9 flex flex-col gap-4 border-t border-[#e7ecea] pt-6 sm:flex-row sm:items-center sm:justify-between">
 
               <div className="flex items-center gap-2 text-[13px] font-bold uppercase tracking-[0.08em] text-[#7d8784]">
                 <FiCheckCircle className="text-[#093372]" />

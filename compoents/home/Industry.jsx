@@ -111,7 +111,7 @@ export default function Industry() {
       <div className="relative mx-auto max-w-[1500px] px-4 sm:px-6 lg:px-10 xl:px-12">
 
         {/* ================= HEADER ================= */}
-        <div className="mb-12 grid gap-8 lg:mb-16 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
+        <div className="mb-6 grid gap-4 md:mb-16 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
 
           <div>
             <div className="mb-5 flex items-center gap-3">
@@ -122,7 +122,7 @@ export default function Industry() {
               </span>
             </div>
 
-            <h2 className="max-w-4xl text-[38px] font-extrabold leading-[0.98] tracking-[-0.045em] text-[#13211f] sm:text-[50px] lg:text-[64px]">
+            <h2 className="max-w-4xl text-3xl font-extrabold leading-[0.98] tracking-[-0.045em] text-[#13211f] sm:text-[50px] lg:text-[64px]">
               One Technology.
               <span className="block text-[#0d2461]">
                 Multiple Applications.
@@ -131,11 +131,11 @@ export default function Industry() {
           </div>
 
           <div className="lg:pb-1">
-            <p className="max-w-lg text-[13px] leading-6 text-[#687874] sm:text-[14px] sm:leading-7">
+            <p className="max-w-lg text-[13px] leading-5 text-[#687874] sm:text-[14px] sm:leading-7">
               Dharam Engg Work delivers reliable plastic recycling and processing machinery backed by <span className="font-bold">40 years of experience</span>, serving diverse industrial requirements.
             </p>
 
-            <div className="mt-5 flex items-center gap-3">
+            <div className="mt-2 md:mt-5 flex items-center gap-3">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#bb8e2e] opacity-40" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#0d2461]" />
@@ -195,7 +195,7 @@ export default function Industry() {
                 {/* Bottom Content */}
                 <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6">
 
-                  <div className="mb-4 flex items-center gap-2">
+                  <div className="mb-2 md:mb-4 flex items-center gap-2">
                     <span className="h-[2px] w-7 bg-[#bb8e2e] transition-all duration-500 group-hover:w-14" />
 
                     <span className="text-[9px] font-bold uppercase tracking-[0.14em] text-[#bb8e2e] opacity-0 transition-all duration-300 group-hover:opacity-100">
@@ -211,7 +211,7 @@ export default function Industry() {
                     {industry.description}
                   </p> */}
 
-                  <div className="mt-5 flex translate-y-3 items-center gap-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[#bb8e2e] opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                  <div className="mt-2 md:mt-5 flex translate-y-3 items-center gap-2 text-[10px] font-bold uppercase tracking-[0.12em] text-[#bb8e2e] opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
                     Explore application
                     <FiArrowRight className="text-[14px] transition-transform duration-300 group-hover:translate-x-1" />
                   </div>
