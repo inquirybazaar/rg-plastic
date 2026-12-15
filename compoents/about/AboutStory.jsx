@@ -73,7 +73,7 @@ export default function AboutStory() {
             SECTION HEADER
         ===================================================== */}
 
-        <div className="mb-20 max-w-3xl sm:mb-28">
+        <div className="mb-12 max-w-3xl sm:mb-28">
 
           <div className="mb-6 flex items-center gap-3">
             <span className="h-px w-9 bg-[#0d2461]" />
@@ -83,14 +83,14 @@ export default function AboutStory() {
             </span>
           </div>
 
-          <h2 className="text-[42px] font-semibold leading-[1.02] tracking-[-0.035em] text-[#111] sm:text-5xl lg:text-[64px]">
+          <h2 className="text-3xl font-semibold leading-[1.02] tracking-[-0.035em] text-[#111] sm:text-5xl lg:text-[64px]">
             Built on{" "}
             <span className="text-[#0d2461]">quality.</span>
             <br />
             Driven by innovation.
           </h2>
 
-          <p className="mt-7 max-w-2xl text-[15px] leading-7 text-gray-600 sm:text-base">
+          <p className="mt-4 md:mt-7 max-w-2xl text-[15px] md:leading-7 text-gray-600 sm:text-base">
             We combine engineering expertise, dependable machinery and
             customer-focused service to deliver practical solutions for the
             evolving plastic processing industry.

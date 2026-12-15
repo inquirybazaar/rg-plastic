@@ -6,7 +6,7 @@ import { ArrowUpRight, Check } from "lucide-react";
 
 export default function AboutIntro() {
   return (
-    <section className="relative overflow-hidden mt-20 bg-white py-6 sm:py-14 ">
+    <section className="relative overflow-hidden mt-20 bg-white py-10 sm:py-14 ">
       {/* Subtle Background Decoration */}
       <div className="pointer-events-none absolute right-0 top-0 h-[500px] w-[500px] rounded-full bg-[#1261A0]/[0.035] blur-3xl" />
 
@@ -31,7 +31,7 @@ export default function AboutIntro() {
             </div>
 
             {/* Heading */}
-            <h2 className="max-w-[600px] text-[42px] font-semibold leading-[1.02] tracking-[-0.035em] text-[#111111] sm:text-[52px] lg:text-[58px]">
+            <h2 className="max-w-[600px] text-5xl font-semibold leading-[1.02] tracking-[-0.035em] text-[#111111] sm:text-[52px] lg:text-[58px]">
               Engineering
               <br />
               <span className="text-[#0d2461]">Excellence</span>
@@ -40,13 +40,13 @@ export default function AboutIntro() {
             </h2>
 
             {/* Description */}
-            <p className="mt-7 max-w-[540px] text-[15px] leading-7 text-gray-600 sm:text-base">
+            <p className="mt-4 md:mt-7 max-w-[540px] text-[15px] md:leading-7 text-gray-600 sm:text-base">
              Dharam Engg Works was established in 1979. Our manufacturing facility is located in the Wazirpur Industrial Area in New Delhi. Our director, Mr. Dharam Jit Singh, has over 40 years of experience in the design and manufacture of machinery for plastics processing.
 
             </p>
 
             {/* Feature Points */}
-            <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <div className="mt-4 md:mt-8 grid gap-3 sm:grid-cols-2">
               {[
                 "Precision Engineering",
                 "Reliable Performance",

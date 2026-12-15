@@ -54,7 +54,7 @@ Our valued clients are located throughout India. We also export our machines to 
 
         {/* STATS */}
  
-<div className="mt-14 grid grid-cols-2 gap-y-10 sm:mt-16 sm:grid-cols-4 sm:gap-y-0">
+<div className="mt-5 grid grid-cols-2 gap-y-5 sm:mt-16 sm:grid-cols-4 sm:gap-y-0">
   {stats.map((stat, index) => (
     <div
       key={stat.label}
@@ -63,7 +63,7 @@ Our valued clients are located throughout India. We also export our machines to 
       }`}
     >
       <div className="text-4xl font-semibold tracking-tight text-[#111] transition-colors duration-300 group-hover:text-[#0D2461] sm:text-5xl lg:text-[52px]">
-        {stat.number}
+        {stat.number} 
       </div>
 
       <div className="mt-2 text-xs font-medium text-gray-600 transition-colors duration-300 group-hover:text-[#0D2461] sm:text-sm">
