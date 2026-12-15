@@ -89,7 +89,7 @@ export default function Cta() {
 
       const payload = {
         platform: websiteUrl || "Dharam Engg Works CTA Form",
-        platformEmail: "manishkumarstudent87@gmail.com",
+        platformEmail: "info@dharamenggwork.com",
         supplierToken: "N/A",
 
         name: formData.name.trim(),

@@ -91,7 +91,7 @@ export default function SingleProduct({ product }) {
     try {
       const { data } = await axios.post("https://brandbnalo.com/api/form/add", {
         platform: window.location.hostname + window.location.pathname || "Dharam Engg Works Product Form",
-       platformEmail: "manishkumarstudent87@gmail.com",
+       platformEmail: "info@dharamenggwork.com",
         supplierToken: "N/A",
         name: get("name"), phone: get("phone"), email: get("email") || "N/A",
         place: "N/A", product: get("product"), message: get("message") || "N/A",

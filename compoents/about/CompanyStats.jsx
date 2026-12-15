@@ -22,10 +22,10 @@ export default function CompanyStats() {
 
   return (
     <section className="bg-white py-6 sm:py-14">
-      <div className="mx-auto max-w-6xl px-5 sm:px-8">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8">
 
         {/* INTRO */}
-        <div className="mx-auto max-w-4xl text-center">
+        <div className="mx-auto max-w-7xl text-center">
           <p className="text-[17px] leading-[1.55] text-[#222] sm:text-[20px] lg:text-[22px]">
             <span>
              We manufacture machinery for producing plastic granules, production lines for HDPE, rigid PVC, and LDPE pipes, fully automated washing lines, equipment for manufacturing agricultural and garden pipes, machinery for producing plastic twine, tarpaulin production lines, plastic waste crushers, slow-speed granulators, dryers, and other equipment for plastics processing.

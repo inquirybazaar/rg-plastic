@@ -61,7 +61,7 @@ export default function PopupForm({ isOpen, onClose, selectedProduct = "" }) {
     try {
       const { data } = await axios.post("https://brandbnalo.com/api/form/add", {
         platform: window.location.hostname + window.location.pathname || "Dharam Engg Works Popup Form",
-        platformEmail: "manishkumarstudent87@gmail.com", supplierToken: "N/A",
+        platformEmail: "info@dharamenggwork.com", supplierToken: "N/A",
         name: formData.name.trim(), phone: formData.phone.trim(), email: formData.email.trim() || "N/A",
         place: "N/A", product: formData.product, message: formData.message.trim() || "N/A",
       });
