@@ -362,6 +362,8 @@ export default function Cta() {
                       id="cta-phone"
                       type="tel"
                       name="phone"
+                      maxLength={10}
+                      minLength={10}
                       placeholder="+91 98765 43210"
                       value={formData.phone}
                       onChange={handleChange}

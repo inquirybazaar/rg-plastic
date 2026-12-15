@@ -350,6 +350,8 @@ export default function ContactPage() {
                     <input
                       type="tel"
                       name="phone"
+                      minLength={10}
+                      maxLength={10}
                       required
                       disabled={loading}
                       placeholder="+91 9876543210"
