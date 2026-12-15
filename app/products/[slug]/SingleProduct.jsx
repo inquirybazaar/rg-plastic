@@ -103,30 +103,31 @@ export default function SingleProduct({ product }) {
 </div>
 
       {/* Thumbnail Gallery Below */}
-      <div className="flex gap-3 overflow-x-auto pb-2">
-        {product.images.map((img, i) => (
-          <button
-            key={img.src}
-            type="button"
-            onClick={() => setActive(i)}
-            aria-label={`Show ${img.label}`}
-            aria-pressed={active === i}
-            className={`relative h-24 w-24 shrink-0 overflow-hidden rounded-lg border-2 bg-white transition-colors ${focus} ${
-              active === i
-                ? "border-[#0d2461]"
-                : "border-transparent hover:border-slate-300"
-            }`}
-          >
-            <Image
-              src={img.src}
-              alt=""
-              fill
-              sizes="96px"
-              className="object-contain p-2"
-            />
-          </button>
-        ))}
-      </div>
+     <div className="flex gap-3 overflow-x-auto pb-2">
+  {product.images?.map((img, i) => (
+    <button
+      key={`${img.src}-${i}`}
+      type="button"
+      onClick={() => setActive(i)}
+      aria-label={`Show ${img.label || `Image ${i + 1}`}`}
+      aria-pressed={active === i}
+      className={`relative flex h-24 w-24 shrink-0 items-center justify-center overflow-hidden rounded-lg border-2 bg-white p-2 transition-all duration-300 ${focus} ${
+        active === i
+          ? "border-[#0d2461]"
+          : "border-slate-200 hover:border-[#0d2461]"
+      }`}
+    >
+      <Image
+        src={img.src}
+        alt={img.alt || product.name}
+        width={96}
+        height={96}
+        unoptimized
+        className="h-full w-full object-contain"
+      />
+    </button>
+  ))}
+</div>
     </div>
 
     {/* Product Information */}
