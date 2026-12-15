@@ -41,7 +41,7 @@ export default function AboutIntro() {
 
             {/* Description */}
             <p className="mt-4 md:mt-7 max-w-[540px] text-[15px] md:leading-7 text-gray-600 sm:text-base">
-             Dharam Engg Works was established in 1979. Our manufacturing facility is located in the Wazirpur Industrial Area in New Delhi. Our director, Mr. Dharam Jit Singh, has over 40 years of experience in the design and manufacture of machinery for plastics processing.
+             Dharam Engg Works was established in 1979. Our manufacturing facility is located in the Wazirpur Industrial Area in New Delhi. Our director, Mr. Dharam Jit Singh, has over 46+ years of experience in the design and manufacture of machinery for plastics processing.
 
             </p>
 

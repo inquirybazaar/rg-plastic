@@ -132,7 +132,7 @@ export default function Industry() {
 
           <div className="lg:pb-1">
             <p className="max-w-lg text-[13px] leading-5 text-[#687874] sm:text-[14px] sm:leading-7">
-              Dharam Engg Work delivers reliable plastic recycling and processing machinery backed by <span className="font-bold">40 years of experience</span>, serving diverse industrial requirements.
+              Dharam Engg Work delivers reliable plastic recycling and processing machinery backed by <span className="font-bold">46+ years of experience</span>, serving diverse industrial requirements.
             </p>
 
             <div className="mt-2 md:mt-5 flex items-center gap-3">

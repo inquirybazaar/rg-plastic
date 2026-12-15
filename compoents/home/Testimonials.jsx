@@ -182,7 +182,7 @@ export default function Testimonials() {
             {/* Large stat */}
             <div className="mb-8">
               <div className="text-[72px] font-extrabold leading-none tracking-[-0.06em] text-[#0d2461] sm:text-[88px]">
-                25+
+                46+
               </div>
 
               <div className="mt-1 text-[13px] font-bold uppercase tracking-[0.13em] text-[#495652]">

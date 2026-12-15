@@ -3,7 +3,7 @@
 export default function CompanyStats() {
   const stats = [
     {
-      number: "10+",
+      number: "46+",
       label: "Years of Experience",
     },
     {

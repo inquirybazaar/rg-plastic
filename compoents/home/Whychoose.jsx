@@ -114,7 +114,7 @@ export default function Whychoose() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl text-[13px] leading-7 text-[#74807c] sm:text-[15px]">
-            With 40 years of experience, we strive to deliver dependable machinery solutions for diverse industrial processing requirements.
+            With 46+ years of experience, we strive to deliver dependable machinery solutions for diverse industrial processing requirements.
           </p>
         </div>
 
@@ -213,7 +213,7 @@ export default function Whychoose() {
               {/* Experience badge */}
               <div className="absolute w-fit justify-center items-center -bottom-5 left-25  z-20 rounded-xl border border-white bg-white px-4 py-3 shadow-[0_10px_30px_rgba(0,0,0,0.10)]">
                 <div className="text-[27px] text-center font-extrabold leading-none tracking-[-0.04em] text-[#093372]">
-                  25+
+                  46+
                 </div>
 
                 <div className="mt-1 text-[8px]  text-center font-bold uppercase tracking-[0.1em] text-[#7b8783]">

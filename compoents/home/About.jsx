@@ -104,7 +104,7 @@ export default function AboutSection() {
               <div className="relative max-w-[620px] space-y-4 text-[13px] leading-6 text-black sm:text-[14px] sm:leading-6">
 
                 <p>
-Dharam Engg. Works is a trusted manufacturer of plastic processing and recycling machinery, established in 1979 and based in the Wazirpur Industrial Area, New Delhi. With over 40 years of industry experience, we specialize in producing high-quality equipment, including plastic granulation lines; machinery for the production of HDPE, rigid PVC, and LDPE pipes; fully automated washing lines; equipment for agricultural and garden pipes; machinery for manufacturing plastic twine (sutli); tarpaulin production lines; plastic waste crushers; and various other plastic processing machines. By placing a strong emphasis on high-quality engineering, optimal design, durable construction, and reliable performance, we strive to meet the diverse needs of the industry. Our skilled technicians ensure the highest production standards, while our customer-centric approach and after-sales support help businesses enhance their productivity and achieve high operational efficiency.
+Dharam Engg. Works is a trusted manufacturer of plastic processing and recycling machinery, established in 1979 and based in the Wazirpur Industrial Area, New Delhi. With over 46+ years of industry experience, we specialize in producing high-quality equipment, including plastic granulation lines; machinery for the production of HDPE, rigid PVC, and LDPE pipes; fully automated washing lines; equipment for agricultural and garden pipes; machinery for manufacturing plastic twine (sutli); tarpaulin production lines; plastic waste crushers; and various other plastic processing machines. By placing a strong emphasis on high-quality engineering, optimal design, durable construction, and reliable performance, we strive to meet the diverse needs of the industry. Our skilled technicians ensure the highest production standards, while our customer-centric approach and after-sales support help businesses enhance their productivity and achieve high operational efficiency.
                 </p>
               </div>
 
@@ -154,7 +154,7 @@ Dharam Engg. Works is a trusted manufacturer of plastic processing and recycling
               <div className="mt-5 grid max-w-[650px] grid-cols-3 border-t border-[#0d2461]/20 pt-3">
                 <div className="pr-3 sm:pr-6">
                   <div className="text-[25px] font-extrabold tracking-tight text-[#0d2461] sm:text-[32px]">
-                    40+
+                    46+
                   </div>
 
                   <p className="mt-1 text-[8px] font-bold uppercase leading-4 tracking-wider text-black/55 sm:text-[10px]">

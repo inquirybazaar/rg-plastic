@@ -10,7 +10,7 @@ const sections = [
     eyebrow: "WHAT DRIVES US",
     number: "01",
     description:
-      "At Dharam Engg. Works, we manufacture reliable machinery for plastics processing and recycling, drawing on over 40 years of industry experience. We prioritize high-quality engineering, durable construction, and efficiency to meet the demands of our clients. Through skilled craftsmanship, continuous innovation, and robust after-sales support, we strive to ensure the complete satisfaction of our customers.",
+      "At Dharam Engg. Works, we manufacture reliable machinery for plastics processing and recycling, drawing on over 46+ years of industry experience. We prioritize high-quality engineering, durable construction, and efficiency to meet the demands of our clients. Through skilled craftsmanship, continuous innovation, and robust after-sales support, we strive to ensure the complete satisfaction of our customers.",
     points: [
       "Deliver Reliable Machinery",
       "Focus on Quality & Performance",

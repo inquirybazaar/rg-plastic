@@ -5060,7 +5060,7 @@ export const products = [
     ],
 
     overview:
-      "Dharam Engg Work offers high-performance LDPE Film Machines designed for producing low-density polyethylene films used in packaging and industrial applications. With 40 years of experience in machinery manufacturing, the company offers models to accommodate different production capacities and film-size requirements. The DEW LD series includes three configurations with screw diameters ranging from 45 mm to 65 mm and maximum output capacities from 40 to 80 kg/hr. These machines are designed to support efficient film extrusion when operated with suitable materials and processing conditions.",
+      "Dharam Engg Work offers high-performance LDPE Film Machines designed for producing low-density polyethylene films used in packaging and industrial applications. With 46+ years of experience in machinery manufacturing, the company offers models to accommodate different production capacities and film-size requirements. The DEW LD series includes three configurations with screw diameters ranging from 45 mm to 65 mm and maximum output capacities from 40 to 80 kg/hr. These machines are designed to support efficient film extrusion when operated with suitable materials and processing conditions.",
 
     features: [
       {
@@ -5280,7 +5280,7 @@ export const products = [
     ],
 
     overview:
-      "Dharam Engg Work manufactures the HM Mini Machine, a compact plastic film extrusion machine designed for small-scale production requirements. With 40 years of experience in machinery manufacturing, the company offers equipment solutions for businesses seeking practical and space-conscious plastic processing machinery. The DEW HM 45 model features a 35 mm screw diameter, a 2 HP main motor, a maximum output capacity of 7 kg/hr, and a maximum film size of 10 inches.",
+      "Dharam Engg Work manufactures the HM Mini Machine, a compact plastic film extrusion machine designed for small-scale production requirements. With 46+ years of experience in machinery manufacturing, the company offers equipment solutions for businesses seeking practical and space-conscious plastic processing machinery. The DEW HM 45 model features a 35 mm screw diameter, a 2 HP main motor, a maximum output capacity of 7 kg/hr, and a maximum film size of 10 inches.",
 
     features: [
       {
