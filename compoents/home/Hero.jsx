@@ -201,7 +201,7 @@ export default function Hero() {
                 sm:leading-6
               "
             >
-              Dharam Engg Work is an experienced Plant
+              Dharam Engg Work is an experienced plastic
               Processing Machine Manufacturer offering
               vented extruders, granule machines, Thermocol
               and EPS recycling machines.

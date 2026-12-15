@@ -16,7 +16,7 @@ const processSteps = [
     icon: FiMessageSquare,
     title: "Consultation & Machine Requirements",
     description:
-      "We understand your processing requirements, material specifications, production capacity, industrial application, and machine expectations to identify a suitable plant processing machinery solution for your business.",
+      "We understand your processing requirements, material specifications, production capacity, industrial application, and machine expectations to identify a suitable plastic processing machinery solution for your business.",
   },
   {
     number: "02",
@@ -28,16 +28,16 @@ const processSteps = [
   {
     number: "03",
     icon: FiTool,
-    title: "Plant Processing Machine Manufacturing & Assembly",
+    title: "Plastic Processing Machine Manufacturing & Assembly",
     description:
-      "We emphasize quality manufacturing, precision component fitting, and careful machine assembly to deliver plant processing equipment designed for durability, functionality, and reliable industrial operation.",
+      "We emphasize quality manufacturing, precision component fitting, and careful machine assembly to deliver plastic processing equipment designed for durability, functionality, and reliable industrial operation.",
   },
   {
     number: "04",
     icon: FiCheckCircle,
     title: "Quality Inspection & Machine Delivery",
     description:
-      "Before dispatch, machines undergo appropriate quality inspections and functional checks to verify compliance with agreed specifications. Our goal is to deliver dependable plant processing machinery that supports efficient industrial operations.",
+      "Before dispatch, machines undergo appropriate quality inspections and functional checks to verify compliance with agreed specifications. Our goal is to deliver dependable plastic processing machinery that supports efficient industrial operations.",
   },
 ];
 
@@ -196,7 +196,7 @@ export default function Work() {
             href="/contact"
             className="group inline-flex h-12 items-center gap-3 rounded-md bg-[#00356B] px-6 text-[10px] md:text-[12px] font-bold uppercase tracking-[0.05em] text-white shadow-[0_8px_25px_rgba(0,53,107,0.18)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#061A2A] hover:shadow-[0_12px_32px_rgba(0,53,107,0.25)]"
           >
-            <span>Contact Us for Plant Processing Machinery</span>
+            <span>Contact Us for Plastic Processing Machinery</span>
 
             <span className="flex h-7 w-7 items-center justify-center rounded-md bg-white/10">
               <FiArrowRight className="text-[14px] transition-transform duration-300 group-hover:translate-x-1" />

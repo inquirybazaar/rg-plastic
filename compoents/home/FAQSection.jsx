@@ -150,74 +150,76 @@ export default function FAQSection() {
           {/* =================================================
               RIGHT INFORMATION CARD
           ================================================= */}
-          <div className="relative overflow-hidden rounded-[24px] bg-[#F4F8FB] p-4 sm:p-6">
+          <div className="relative flex h-full flex-col overflow-hidden rounded-[24px] bg-[#F4F8FB] p-4 sm:p-6">
 
-            {/* Heading */}
-            <div className="px-1">
+  {/* Heading */}
+  <div className="px-1">
+    <div className="flex items-center gap-2">
+      <div className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E1F0FA]">
+        <Settings2
+          size={14}
+          className="text-[#0d2461]"
+        />
+      </div>
 
-              <div className="flex items-center gap-2">
-
-                <div className="flex h-7 w-7 items-center justify-center rounded-full bg-[#E1F0FA]">
-                  <Settings2
-                    size={14}
-                    className="text-[#0d2461]"
-                  />
-                </div>
-
-                <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#0d2461]">
-                  FAQs
-                </span>
-
-              </div>
-
-              <h2 className="mt-4 max-w-xl text-2xl font-semibold leading-[1.08] tracking-tight text-[#111C24] sm:text-4xl">
-                Answers to Your Most
-                <br className="hidden sm:block" />
-                Common Machinery Questions
-              </h2>
-
-              <p className="mt-2 md:mt-4 max-w-lg text-sm leading-6 text-gray-500">
-                Find answers to common questions about our plastic processing
-                machinery, applications, selection and customer support.
-              </p>
-
-            </div>
-
-
-            {/* IMAGE */}
-         
-{/* IMAGE */}
-<div className="relative mt-7 h-[280px] overflow-hidden rounded-2xl sm:h-[340px] lg:h-[390px]">
-
-  <Image
-    src="/faq.avif"
-    alt="Dharam Engg. Works Plastic Processing and Recycling Machinery"
-    fill
-    priority
-    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
-    className="object-cover object-center transition-transform duration-700 hover:scale-105"
-  />
-
-  {/* Overlay */}
-  <div className="absolute inset-0 bg-gradient-to-t from-[#061A2A]/50 via-transparent to-transparent" />
-
-  {/* Floating Stat */}
-  <div className="absolute bottom-4 left-4 rounded-2xl bg-white/95 px-5 py-4 shadow-[0_10px_35px_rgba(0,0,0,0.15)] backdrop-blur-md sm:bottom-5 sm:left-5">
-
-    <div className="text-3xl font-bold tracking-tight text-[#0d2461]">
-      100+
+      <span className="text-xs font-semibold uppercase tracking-[0.15em] text-[#0d2461]">
+        FAQs
+      </span>
     </div>
 
-    <div className="mt-0.5 text-xs font-medium text-gray-600">
-      Customers Served
-    </div>
+    <h2 className="mt-4 max-w-xl text-2xl font-semibold leading-[1.08] tracking-tight text-[#111C24] sm:text-4xl">
+      Answers to Your Most
+      <br className="hidden sm:block" />
+      Common Machinery Questions
+    </h2>
 
+    <p className="mt-2 max-w-lg text-sm leading-6 text-gray-500 md:mt-4">
+      Find answers to common questions about our plastic processing
+      machinery, applications, selection and customer support.
+    </p>
+  </div>
+
+  {/* Image */}
+  <div className="relative mt-7 h-[280px] shrink-0 overflow-hidden rounded-2xl sm:h-[340px] lg:h-[390px]">
+    <Image
+      src="/faq.avif"
+      alt="Dharam Engg. Works Plastic Processing and Recycling Machinery"
+      fill
+      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
+      className="object-cover object-center transition-transform duration-700 hover:scale-105"
+    />
+
+    {/* Overlay */}
+    <div className="absolute inset-0 bg-gradient-to-t from-[#061A2A]/50 via-transparent to-transparent" />
+
+    {/* Floating Stat */}
+    <div className="absolute bottom-4 left-4 rounded-2xl bg-white/95 px-5 py-4 shadow-[0_10px_35px_rgba(0,0,0,0.15)] backdrop-blur-md sm:bottom-5 sm:left-5">
+      <div className="text-3xl font-bold tracking-tight text-[#0d2461]">
+        100+
+      </div>
+
+      <div className="mt-0.5 text-xs font-medium text-gray-600">
+        Customers Served
+      </div>
+    </div>
+  </div>
+
+  {/* Bottom Company Branding */}
+  <div className="hidden md:block mt-auto pt-6 md:pt-8">
+    <div className="border-t border-[#0d2461]/10 pt-5">
+
+      <h2 className="text-center text-[clamp(24px,3.5vw,44px)] font-extrabold uppercase leading-none tracking-[-0.05em] text-[#0d2461]">
+        Dharam Engg. Works
+      </h2>
+
+      <p className="mt-3 text-center text-[9px] font-semibold uppercase tracking-[0.18em] text-gray-500 sm:text-[11px]">
+        Plastic Processing & Recycling Machinery
+      </p>
+
+    </div>
   </div>
 
 </div>
-
-
-          </div>
 
         </div>
 
