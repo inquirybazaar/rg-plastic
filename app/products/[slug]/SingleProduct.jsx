@@ -41,6 +41,7 @@ function Heading({ title, intro, light }) {
 }
 
 export default function SingleProduct({ product }) {
+  console.log(product)
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
   const [active, setActive] = useState(0);
@@ -84,20 +85,22 @@ export default function SingleProduct({ product }) {
     <div className="flex min-w-0 flex-col gap-4">
 
       {/* Main Image */}
-      <div className="relative h-[500px] w-full overflow-hidden rounded-xl border border-slate-200 bg-white sm:h-[400px] ">
-        <Image
-          src={current.src}
-          alt={current.alt}
-          fill
-          priority
-          sizes="(max-width: 1024px) 100vw, 65vw"
-          className="object-contain p-5 sm:p-8 lg:p-10"
-        />
+    <div className="relative h-[300px] w-full overflow-hidden rounded-xl border border-slate-200 bg-white sm:h-[400px] lg:h-[500px]">
+  <Image
+    key={current.src}
+    src={current.src}
+    alt={current.alt || product.name}
+    fill
+    unoptimized
+    priority
+    sizes="(max-width: 768px) 100vw, 50vw"
+    className="object-contain p-5 sm:p-8 lg:p-10"
+  />
 
-        <span className="absolute bottom-5 left-5 rounded bg-[#0B2233] px-3 py-1.5 text-xs font-medium text-white">
-          {current.label}
-        </span>
-      </div>
+  <span className="absolute bottom-5 left-5 rounded bg-[#0B2233] px-3 py-1.5 text-xs font-medium text-white">
+    {current.label}
+  </span>
+</div>
 
       {/* Thumbnail Gallery Below */}
       <div className="flex gap-3 overflow-x-auto pb-2">
