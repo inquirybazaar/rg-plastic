@@ -10,4 +10,4 @@ Disallow: /?s=
 Disallow: /search/
 
 # Sitemap location
-Sitemap: https://plasticprocessingmachine.com/sitemap_index.xml
+Sitemap: https://plasticprocessingmachine.com/sitemap.xml

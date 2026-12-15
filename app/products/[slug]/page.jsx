@@ -148,7 +148,12 @@ export async function generateMetadata({ params }) {
     return { title: "Product Not Found" };
   }
 
-  return metadata;
+  return {
+    ...metadata,
+    alternates: {
+      canonical: `/products/${encodeURIComponent(slug)}`,
+    },
+  };
 }
 
 export default async function Page({ params }) {

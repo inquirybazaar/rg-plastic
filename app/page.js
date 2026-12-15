@@ -19,25 +19,28 @@ export const metadata = {
   title: "Plastic Processing & Recycling Machinery Manufacturer | Dharam Engg",
   description:
     "Dharam Engg. Works is a leading plastic processing and recycling machinery manufacturer in India, offering granule machines, extruders, pipe machines and recycling solutions.",
+  alternates: {
+    canonical: "/",
+  },
 };
 
 export default function Home() {
   return (
     <>
-      
-      <HomeReveal><Hero/></HomeReveal>
-      <HomeReveal><AboutSection/></HomeReveal>
-      <HomeReveal><ProductSlider/></HomeReveal>
-      <HomeReveal><Work/></HomeReveal>
-      <HomeReveal><ServiceSupport/></HomeReveal>
-      <HomeReveal><Whychoose/></HomeReveal>
+
+      <HomeReveal><Hero /></HomeReveal>
+      <HomeReveal><AboutSection /></HomeReveal>
+      <HomeReveal><ProductSlider /></HomeReveal>
+      <HomeReveal><Work /></HomeReveal>
+      <HomeReveal><ServiceSupport /></HomeReveal>
+      <HomeReveal><Whychoose /></HomeReveal>
       {/* <Why2/> */}
-      <HomeReveal><Industry/></HomeReveal>
-      <HomeReveal><Testimonials/></HomeReveal>
-      <HomeReveal><MachineryCTA/></HomeReveal>
-      <HomeReveal><FAQSection/></HomeReveal>
-      <HomeReveal><Cta/></HomeReveal>
-   
+      <HomeReveal><Industry /></HomeReveal>
+      <HomeReveal><Testimonials /></HomeReveal>
+      <HomeReveal><MachineryCTA /></HomeReveal>
+      <HomeReveal><FAQSection /></HomeReveal>
+      <HomeReveal><Cta /></HomeReveal>
+
     </>
   );
 }

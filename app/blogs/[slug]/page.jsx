@@ -22,6 +22,9 @@ export async function generateMetadata({ params }) {
   return {
     title: blog.metaTitle || blog.title,
     description: blog.metaDescription || undefined,
+    alternates: {
+      canonical: `/blogs/${encodeURIComponent(slug)}`,
+    },
   };
 }
 
