@@ -140,7 +140,7 @@ export default function ContactPage() {
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           {" "}
           {/* ===================================================== TOP HEADING ===================================================== */}{" "}
-          <div className="mb-7 md:mb-14 max-w-3xl sm:mb-16">
+          <div className="mb-7 md:mb-14 max-w-5xl sm:mb-16">
             {" "}
             <div className="mb-5 flex items-center gap-3">
               {" "}
@@ -150,16 +150,15 @@ export default function ContactPage() {
                 Get In Touch{" "}
               </span>{" "}
             </div>{" "}
-            <h2 className="text-4xl font-semibold leading-[1.03] tracking-[-0.035em] text-[#111] sm:text-5xl lg:text-[60px]">
+            <h2 className="text-4xl font-semibold leading-[1.03] tracking-[-0.035em] text-[#111] sm:text-5xl ">
               {" "}
-              Let&apos;s build the <br />{" "}
-              <span className="text-[#0d2461]">right solution.</span>{" "}
+              Looking for reliable plastic processing 
+ <br />{" "}
+              <span className="text-[#0d2461]">and recycling machinery?</span>{" "}
             </h2>{" "}
             <p className="mt-3 md:mt-6 max-w-2xl text-[15px] md:leading-7 text-gray-600 sm:text-base">
               {" "}
-              Have a machinery requirement or looking for the right plastic
-              processing solution? Share your requirements with us and our team
-              will get back to you.{" "}
+               We deliver quality-engineered solutions designed to improve productivity, ensure consistent performance and support your business growth.{" "}
             </p>{" "}
           </div>{" "}
           {/* ===================================================== MAIN CONTACT GRID ===================================================== */}{" "}
