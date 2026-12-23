@@ -17,10 +17,10 @@ const geistMono = Geist_Mono({
 export const metadata = {
   metadataBase: new URL("https://plasticprocessingmachine.com"),
 
-  title: "Plastic Processing Machine Manufacturer in India | Dharam Engg. Works",
+  title: "Plastic Processing Machine & Recycling Machinery Manufacturer",
 
   description:
-    "Explore plastic processing and recycling machinery manufactured by Dharam Engg. Works for industrial plastic manufacturing applications.",
+    "Dharam Engg. Works is a leading plastic processing Machine and recycling machinery manufacturer in India. Explore granule machines, extruders, recycling machines and industrial solutions.",
 };
 
 // JSON-LD Schema

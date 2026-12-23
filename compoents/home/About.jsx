@@ -91,9 +91,9 @@ export default function AboutSection() {
 
               {/* Heading */}
               <h2 className="relative max-w-full text-2xl font-extrabold  leading-[1.08] tracking-[-0.025em] text-[#0d2461] sm:text-[39px]  ">
-                Leading Plastic Processing {" "}
+                Leading Plastic Processing Machine{" "}
                 <span className=" text-[#0d2461]">
-                  & Recycling Machinery Manufacturer
+                 & Recycling Machinery Manufacturer 
                 </span>
               </h2>
 
