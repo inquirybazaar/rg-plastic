@@ -16,9 +16,9 @@ import ServiceSupport from "@/compoents/home/ServiceSupport";
 // import Image from "next/image";
 
 export const metadata = {
-  title: "Plastic Processing & Recycling Machinery Manufacturer | Dharam Engg",
+  title: "Plastic Processing Machine & Recycling Machinery Manufacturer",
   description:
-    "Dharam Engg. Works is a leading plastic processing and recycling machinery manufacturer in India, offering granule machines, extruders, pipe machines and recycling solutions.",
+    "Dharam Engg. Works is a leading plastic processing Machine and recycling machinery manufacturer in India. Explore granule machines, extruders, recycling machines and industrial solutions.",
   alternates: {
     canonical: "/",
   },
