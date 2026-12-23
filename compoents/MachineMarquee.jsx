@@ -6,7 +6,7 @@ const machines = [
   "Granules Making Machine",
   "High Speed Mixer",
   "Plastic Scrap Grinder Machine",
-  "Handheld Inkjet Printer",
+  
 ];
 
 export default function MachineMarquee() {
